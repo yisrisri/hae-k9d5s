@@ -1378,6 +1378,12 @@ for(const n in Q){const q=Q[n];
 for(const f of ['s','k','a'])q[f]=q[f].replace(/\$(x=[^$,]*),\\ (y=[^$,]*)\$/g,(m,a,b)=>"$"+a+"$ 이고 $"+b+"$");
 if(n!=574)q.s=q.s.replace(/^([①②③④]) *$/gm,(m,c)=>{const g=q.d.match(new RegExp(c+"\\s*([^①②③④]+)"));return g?c+" "+g[1].trim():c});
 q.s=q.s.replace(/^([①②③④]) +(?=\$\$)/gm,(m,c)=>{const g=q.d.match(new RegExp(c+"\\s*([^①②③④]+)"));return (g?c+" "+g[1].trim():c)+"\n"});}
+// 범위·부등식을 나눠 푸는 문제는 ⅰ), ⅱ) 로 표시
+[590,591,592,593,594,595,596,597,598,599,600,610,625,626,627,628,629,630,632,633,634,635,636,685,686,687,688,689,703,705,706,733,734,736,737,738,739,740,741,742,745,747].forEach(n=>{const q=Q[n],R={"①":"ⅰ)","②":"ⅱ)","③":"ⅲ)"};
+if(n===596)q.s=q.s.replace(/^① /m,"").replace(/^② /m,"ⅰ) ").replace(/^둘째를/m,"ⅱ) 둘째를");
+if(n===736)q.s=q.s.replace(/^① /m,"").replace(/^② /m,"ⅰ) ").replace(/^(?=\$x\^2\+2x-4<4\$ 에서)/m,"ⅱ) ");
+q.s=q.s.replace(/^([①②③④]) (.*)$/gm,(m,c,t)=>c==="①"||c==="②"||(c==="③"&&t.includes("일 때"))?R[c]+" "+t:t);
+q.k=q.k.replace("작은 범위부터 ①②③","작은 범위부터 차례대로");});
 const FORM="https://docs.google.com/forms/d/e/1FAIpQLSe_-ZDQCsJPoygNVbzCdIXwV59EbY57s-dg1EzUOxn-xlVN3g/formResponse";
 const CODES={"5c84e6614d5f1cbda88a1c94edcf70744ae2d23208424f37587e0ea7ef9c16df":"목토K","ccbc0e6939c3f7ceadecf96df91e7cf0012f16bddc70c275f2ac9450dc2be092":"목토K","67014e721b5a8b757bc30db48d6312a1684f84bd7f4bc83bd70c4535b6c85831":"목토K","dd293cddc54bf4d87953d3567d662acd7efb3e9cf4983fdd4b151441aface2bb":"목토K","f8fd6cd14fd72a6ee4abe69d4378afbe081296ddadae8b9a379e41ec8a4bd4da":"목토K","63fc9a82e1a5909252cc99599e28750542240e640652fd78bbd68e51a06de61b":"목토K","00919f1e093075e92520fb5b4f6fba7f14c93d4099bed292e7890c67981c7741":"목토K","b31f8bf26ff65adea35face15931fcd84c826aa1ac3b2cd6cbb8b05dd0d21245":"목토K","629f4e65c0512be7df911974a9c93bff93bba2cba3ab5c5ebb81d480950040c4":"목토K","6e7bdfcea5861d367a52a0fb9384b313f07f7f6caeea1d5a9dd9cb7020f2954e":"선생님"};
 let T0=0,me=null,quiet=false;
