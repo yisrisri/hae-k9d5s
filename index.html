@@ -1,0 +1,1494 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>이슬샘 문제 해설집 (K반 공수1 정규수업)</title>
+<meta name="claude:search" content="문제 번호를 누르면 미리 만들어 둔 수학 풀이를 보여주는 해설 페이지. 여러 가지 부등식 단원이며 힌트 보기와 그래프가 있다.">
+<meta property="og:type" content="website"><meta property="og:title" content="여러 가지 부등식 (K반 공수1 정규수업)"><meta property="og:description" content="이슬샘 수업 친구들의 과제를 돕는 해설집이에요. 충분히 고민한 뒤 막힐 때만 열어 보세요!">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{--bg:#f4f7f6;--card:#fff;--ink:#17211f;--sub:#5b6b68;--main:#0f6e64;--line:#cfdedb}
+@media (prefers-color-scheme:dark){:root{--bg:#101716;--card:#19221f;--ink:#e8f0ee;--sub:#a3b5b1;--main:#3fb5a6;--line:#2e3f3b}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,sans-serif;word-break:keep-all}
+main{max-width:640px;margin:0 auto;padding:14px}
+header{position:relative;overflow:hidden;background:linear-gradient(135deg,#0b5a52,#1a9b8c);color:#fff;border-radius:18px;padding:18px 108px 16px 18px;min-height:128px;margin:2px 0 10px;box-shadow:0 4px 14px rgba(15,110,100,.25)}
+header::after{content:"y = ax² + bx + c";position:absolute;left:14px;bottom:-4px;font:italic 700 26px/1 KaTeX_Main,serif;color:#fff;opacity:.13;white-space:nowrap;pointer-events:none}
+.tag{display:inline-block;font-size:12px;background:rgba(255,255,255,.2);border-radius:20px;padding:0 10px;line-height:1.7}
+.ch{position:absolute;right:8px;bottom:0;height:116px;width:auto;filter:drop-shadow(0 2px 4px rgba(0,0,0,.25))}
+h1{font:400 28px/1.25 Nalgae,system-ui,sans-serif;margin:6px 0 0;letter-spacing:-.5px}
+header .sub{font-size:15px;opacity:.9}
+.chip{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;background:#fff;color:#0b5a52;border-radius:8px;padding:0 10px;line-height:1.8}
+.guide{margin:0 0 4px;font-size:14px;color:var(--sub);line-height:1.6}.guide b{color:var(--main)}.intro{margin:0 0 10px;padding:12px 14px;background:#fff8e6;border:1px solid #f0dca0;border-radius:12px;font-size:14px;line-height:1.7;color:#5a4a1a}.intro b{color:#b8741a}
+footer{text-align:center;color:var(--sub);font-size:13px;margin:18px 0 6px}
+#gate{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px;margin:0 0 10px}
+#gate h2{margin:0 0 4px;font:400 24px Nalgae,system-ui,sans-serif}
+#gate p{margin:4px 0 10px;color:var(--sub);font-size:14px;line-height:1.6}
+#gate .row,#gate .names{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+#gate input{width:100%;box-sizing:border-box;font:inherit;font-size:18px;letter-spacing:4px;text-align:center;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-top:6px}
+#go{width:100%;margin-top:10px;padding:12px;background:var(--main);color:var(--bg);font-weight:700;border:0}
+#go:disabled{opacity:.4}
+#who{font-size:13px;color:var(--sub);margin:0 0 6px}#who a{color:var(--main);cursor:pointer;text-decoration:underline}
+.fb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0}
+#nav{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:12px 0}#out{grid-column:1/-1;min-width:0}
+button{font:inherit;padding:8px 0;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+button[aria-pressed=true]{background:var(--main);color:var(--bg);font-weight:700}
+.s{background:var(--card);border:1.5px solid var(--k);border-radius:12px;padding:8px 10px;margin:0 0 10px}
+.s>b{display:inline-block;background:color-mix(in srgb,var(--k) 18%,transparent);border-radius:6px;padding:0 8px}
+.katex-html{white-space:nowrap}
+.fit .ln{display:inline-block}.fit.mid{display:block;text-align:center;margin:.4em 0}
+.katex-display{overflow-x:auto;overflow-y:hidden;margin:.4em 0;padding:2px 0}
+svg[role=img]{display:block;width:100%;max-width:360px;margin:6px auto;fill:var(--ink);font-size:13px}
+.gw{position:relative;max-width:360px;margin:6px auto}.gw svg{margin:0}.ax{position:absolute;white-space:nowrap;font-size:13px;line-height:1.2;transform:translate(-50%,-50%)}.gw text{font-family:KaTeX_Main,serif;font-size:15px}.lb{position:absolute;white-space:nowrap;font-size:12px;line-height:1.2;background:var(--card);border-radius:4px;padding:0 2px}.lb .katex-display{margin:0}
+#full{width:100%;margin-bottom:10px}
+@font-face{font-family:Nalgae;src:url(nalgae.ttf)}
+.hw .s{font-family:Nalgae,system-ui,sans-serif;font-size:19px;line-height:2}
+.syn{color:#2747c9;margin:6px 0;line-height:1.5}.syn table{border-collapse:collapse;margin:0 auto}.syn td{text-align:right;padding:1px 8px;min-width:1.4em;white-space:nowrap}.syn td.dv{border-right:.5px solid}.syn td.ul{border-bottom:.5px solid}.syn td.rm{border-left:.5px solid;border-bottom:.5px solid}.syn td{border-color:rgba(39,71,201,.7)}.syn .katex-html>.base{padding:0!important}@media (prefers-color-scheme:dark){.syn{color:#9db2ff}.syn td{border-color:rgba(157,178,255,.7)}}
+.hw .s .katex-html>.base{padding:4px 0}.hw .lb .katex-html>.base,.hw .ax .katex-html>.base{padding:0}
+.hw .katex .hangul_fallback{font-family:Nalgae}
+.hw .s .katex{color:#2747c9}.hw .lb .katex,.hw .ax .katex{color:inherit}
+@media (prefers-color-scheme:dark){.hw .s .katex{color:#9db2ff}.hw .lb .katex,.hw .ax .katex{color:inherit}}
+.hw .s>b{margin-bottom:6px}
+.hw .pt{font-family:Nalgae,system-ui,sans-serif}
+.hw .s .katex{font-size:1em}
+.hw .katex-display>.katex{font-size:1em}
+.hw .lb .katex,.hw .ax .katex{font-size:1.21em}
+.em{color:#d0342c;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+#nav button.v{position:relative}#nav button.v::before{content:"★";position:absolute;top:1px;left:5px;font-size:10px;line-height:1;color:#e0a100}#nav button.v[aria-pressed=true]::before{color:var(--bg)}
+.vd iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:8px;margin:6px 0 2px}.vd button{width:100%;margin:6px 0 2px}.vd a{font-size:13px;color:var(--main)}
+</style></head><body><main>
+<header><img class="ch" src="iseul-character.png" alt="이슬샘"><span class="tag">학림수학</span><h1>수학은 이슬샘~!</h1><div class="sub">이슬샘 문제 해설집<br>(K반 공수1 정규수업)</div><span class="chip">여러 가지 부등식</span></header>
+<section id="gate" hidden></section><div id="app" hidden><div id="who"></div><p class="intro">이 페이지는 이슬샘 수업을 듣는 친구들의 과제를 돕기 위해 만들었어요.<br><b>해설부터 보면 내 실력이 안 늘어요!</b><br>끝까지 고민해 보고, 꼭 막힐 때만<br><b>힌트 → 이렇게 풀자 → 전체 해설</b> 순서로 열어 보세요.😊<br><b>🔒 외부 공유 금지!</b> 우리 반 친구들만 봐요.</p><p class="guide"><b>①</b> 문제 번호 선택 → <b>②</b> 힌트 보기 → <b>③</b> 이렇게 풀자 →<br><b>④</b> 스스로 풀고 전체 해설로 확인</p>
+<div id="nav"><div id="out"></div></div>
+<footer>학림수학 김이슬T · 010-3399-3825</footer></div><iframe name="hf" hidden></iframe>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>
+const r=String.raw;
+// h:힌트 p:문제읽기 d:설계 s:풀이 g:그래프 c:검산 k:POINT a:답
+const Q={};
+const E=(n,h,p,d,s,k,a,c,g)=>{Q[n]=Object.assign({h,p,d,s,k,a},c?{c}:{},g?{g}:{})};
+const NL=(spec)=>"@N«x|"+spec+"»";
+// 이차함수 그래프: 앞계수 a, x절편 r1,r2 (라벨 포함)
+const PR=(a,r1,r2,l1,l2)=>{const f=x=>a*(x-r1)*(x-r2),m=(r1+r2)/2,w=Math.max((r2-r1)/2*1.7,1.5),lo=Math.min(m-w,-1),hi=Math.max(m+w,1);
+return {h:"x",v:"y",x:[lo,hi],c:[[f,m-w,m+w]],pt:[[r1,0,l1===undefined?""+r1:l1],[r2,0,l2===undefined?""+r2:l2]]}};
+// 꼭짓점 (p,q) 인 포물선
+const PV=(a,p,q,pts)=>{const f=x=>a*(x-p)*(x-p)+q,lo=Math.min(p-2.2,-1),hi=Math.max(p+2.2,1);return {h:"x",v:"y",x:[lo,hi],c:[[f,p-2,p+2]],pt:pts||[]}};
+// 568~578 부등식의 성질
+const sg=(n,ex,why,ans,k)=>E(n,ans==="<"?r`음수를 곱하거나 나누면 부등호 방향이 바뀌어요.`:r`양변에 같은 일을 하면 부등호가 어떻게 될까요?`,r`$a>b$
+$${ex}$ 의 □에 알맞은 부등호`,r`① 어떤 계산을 했는지 ② 방향 정하기`,
+r`① $a>b$ 에서 시작해요.
+${why}
+② 따라서
+$$${ex.replace('\\square',ans)}$$`,k,"$"+ans+"$");
+sg(568,r`a+2\ \square\ b+2`,r`양변에 $2$ 를 더해요. 더해도 방향은 그대로예요.`,">",r`더하기·빼기는 부등호 방향 그대로`);
+sg(569,r`a-1\ \square\ b-1`,r`양변에서 $1$ 을 빼요. 빼도 방향은 그대로예요.`,">",r`더하기·빼기는 부등호 방향 그대로`);
+sg(570,r`3a\ \square\ 3b`,r`양변에 양수 $3$ 을 곱해요. 양수를 곱하면 방향은 그대로예요.`,">",r`양수를 곱하면 방향 그대로`);
+sg(571,r`-a\ \square\ -b`,r`양변에 음수 $-1$ 을 곱해요. 음수를 곱하면 방향이 바뀌어요.`,"<",r`음수를 곱하면 방향 반대`);
+sg(572,r`\dfrac a3\ \square\ \dfrac b3`,r`양변을 양수 $3$ 으로 나눠요. 방향은 그대로예요.`,">",r`양수로 나누면 방향 그대로`);
+sg(573,r`-\dfrac a2\ \square\ -\dfrac b2`,r`양변을 음수 $-2$ 로 나눠요. 음수로 나누면 방향이 바뀌어요.`,"<",r`음수로 나누면 방향 반대`);
+E(574,r`음수를 넣어서 확인해 보세요.`,r`$a>b$
+구하는 것: 옳지 **않은** 것`,r`① 하나씩 확인 ② 반례 찾기`,
+r`보기를 하나씩 확인해요.
+① $a+1>b+1$ (참)
+② $a-2>b-2$ (참)
+③ $-4$ 를 곱하면 $-4a<-4b$
+즉 $-4b>-4a$ (참)
+④ $\dfrac a3>\dfrac b3$ (참)
+⑤ $a^2>b^2$
+$a=1$, $b=-2$ 라 하면 $a>b$ 지만
+$$a^2=1<b^2=4$$
+$$\therefore\ ⑤$$`,r`제곱은 부호에 따라 달라진다`,r`⑤`);
+const rg=(n,ex,why,ans,c)=>E(n,r`$2\le x\le4$ 의 세 부분에 똑같이 계산해요.`,r`$2\le x\le4$
+구하는 것: $${ex}$ 의 값의 범위`,r`① $x$ 의 범위에서 출발 ② 같은 계산`,
+r`① $2\le x\le4$
+② ${why}
+$$${ans}$$`,r`음수를 곱하면 양 끝이 뒤집힌다`,"$"+ans+"$",c);
+rg(575,"x-2",r`각 변에서 $2$ 를 빼요.`,r`0\le x-2\le 2`);
+rg(576,"3x",r`각 변에 $3$ 을 곱해요.`,r`6\le 3x\le 12`);
+rg(577,"-x",r`각 변에 $-1$ 을 곱하면 방향이 바뀌어요.
+$$-2\ge -x\ge -4$$
+작은 수부터 다시 써요.`,r`-4\le -x\le -2`,r`$-2\le -x\le -4$ 라고 쓰면 안 돼요.`);
+rg(578,r`\dfrac1x`,r`양수끼리는 역수를 취하면 크기가 뒤집혀요.
+$x=2$ 일 때 $\dfrac12$, $x=4$ 일 때 $\dfrac14$`,r`\dfrac14\le \dfrac1x\le \dfrac12`);
+// 579~584 일차부등식
+const li=(n,pr,steps,ans,k,c,h)=>E(n,h||r`$x$ 는 왼쪽, 수는 오른쪽으로 모아요.`,r`$${pr}$
+구하는 것: 부등식의 해`,r`① 괄호·분수·소수 정리 ② $x$ 항 모으기 ③ 계수로 나누기`,
+steps+"\n"+NL(ans[1]),k||r`음수로 나누면 부등호 방향이 바뀐다`,"$"+ans[0]+"$",c);
+li(579,r`x+1>4x-5`,r`① 괄호가 없어요.
+② 이항해요.
+$$x-4x>-5-1$$
+$$-3x>-6$$
+③ $-3$ 으로 나누면 방향이 바뀌어요.
+$$x<2$$`,["x<2","(-inf~2)"]);
+li(580,r`3(x+2)<x-8`,r`① 괄호를 풀어요.
+$$3x+6<x-8$$
+② 
+$$2x<-14$$
+③ 
+$$x<-7$$`,["x<-7","(-inf~-7)"]);
+li(581,r`\dfrac12x+7\ge2(x-1)`,r`① 괄호를 풀고 양변에 $2$ 를 곱해요.
+$$x+14\ge4x-4$$
+② 
+$$-3x\ge-18$$
+③ 방향이 바뀌어요.
+$$x\le6$$`,[r`x\le6`,"(-inf~6]"]);
+li(582,r`4(x-3)<2x`,r`① 괄호를 풀어요.
+$$4x-12<2x$$
+② 
+$$2x<12$$
+③ 
+$$x<6$$`,["x<6","(-inf~6)"]);
+li(583,r`\dfrac13x+\dfrac12\le\dfrac12x+1`,r`① 분모 $3,2$ 의 최소공배수 $6$ 을 곱해요.
+$$2x+3\le3x+6$$
+② 
+$$-x\le3$$
+③ 방향이 바뀌어요.
+$$x\ge-3$$`,[r`x\ge-3`,"[-3~inf)"],"",r`$1$ 에도 $6$ 을 곱해요.`);
+li(584,r`0.2x>0.42-0.01x`,r`① 양변에 $100$ 을 곱해요.
+$$20x>42-x$$
+② 
+$$21x>42$$
+③ 
+$$x>2$$`,["x>2","(2~inf)"]);
+// 585~589 ax>b 꼴
+const ab=(n,pr,arr,body,ans,c)=>E(n,r`$x$ 의 계수가 양수, 음수, $0$ 일 때로 나눠요.`,r`$x$ 에 대한 부등식 $${pr}$
+구하는 것: 해`,r`① $Ax$ 꼴 정리 ② $A>0,\ A<0,\ A=0$ 으로 나누기`,
+r`① ${arr}
+② 계수의 부호로 나눠요.
+${body}`,r`문자 계수는 부호를 모르니 세 경우로`,ans,c||r`문자로 바로 나누면 안 돼요.`);
+ab(585,r`ax>a+1`,r`이미 $ax>a+1$ 꼴이에요.`,r`(i) $a>0$ 일 때
+$$x>\dfrac{a+1}{a}$$
+(ii) $a<0$ 일 때 방향이 바뀌어요.
+$$x<\dfrac{a+1}{a}$$
+(iii) $a=0$ 일 때
+$0\cdot x>1$ 이므로 해가 없어요.`,r`$a>0$ 이면 $x>\dfrac{a+1}a$
+$a<0$ 이면 $x<\dfrac{a+1}a$
+$a=0$ 이면 해가 없다.`);
+ab(586,r`(a-1)x<a`,r`$x$ 의 계수는 $a-1$`,r`(i) $a>1$ 일 때
+$$x<\dfrac{a}{a-1}$$
+(ii) $a<1$ 일 때 방향이 바뀌어요.
+$$x>\dfrac{a}{a-1}$$
+(iii) $a=1$ 일 때
+$0\cdot x<1$ 은 항상 참이에요.`,r`$a>1$ 이면 $x<\dfrac a{a-1}$
+$a<1$ 이면 $x>\dfrac a{a-1}$
+$a=1$ 이면 해는 모든 실수`);
+ab(587,r`ax<a+2`,r`이미 $ax<a+2$ 꼴이에요.`,r`(i) $a>0$ 일 때
+$$x<\dfrac{a+2}{a}$$
+(ii) $a<0$ 일 때
+$$x>\dfrac{a+2}{a}$$
+(iii) $a=0$ 일 때
+$0\cdot x<2$ 는 항상 참이에요.`,r`$a>0$ 이면 $x<\dfrac{a+2}a$
+$a<0$ 이면 $x>\dfrac{a+2}a$
+$a=0$ 이면 해는 모든 실수`);
+ab(588,r`(a-1)x>a`,r`$x$ 의 계수는 $a-1$`,r`(i) $a>1$ 일 때
+$$x>\dfrac{a}{a-1}$$
+(ii) $a<1$ 일 때
+$$x<\dfrac{a}{a-1}$$
+(iii) $a=1$ 일 때
+$0\cdot x>1$ 이므로 해가 없어요.`,r`$a>1$ 이면 $x>\dfrac a{a-1}$
+$a<1$ 이면 $x<\dfrac a{a-1}$
+$a=1$ 이면 해가 없다.`);
+ab(589,r`ax+1\ge a^2-x`,r`$x$ 를 왼쪽으로 모아요.
+$$(a+1)x\ge a^2-1$$
+$$(a+1)x\ge(a+1)(a-1)$$`,r`(i) $a>-1$ 일 때
+$$x\ge a-1$$
+(ii) $a<-1$ 일 때 방향이 바뀌어요.
+$$x\le a-1$$
+(iii) $a=-1$ 일 때
+$0\cdot x\ge0$ 은 항상 참이에요.`,r`$a>-1$ 이면 $x\ge a-1$
+$a<-1$ 이면 $x\le a-1$
+$a=-1$ 이면 해는 모든 실수`);
+// 590~600 연립일차부등식
+const sy=(n,pr,l1,l2,ans,lines,a,c,h)=>E(n,h||r`각각 풀고 수직선에서 겹치는 부분을 찾아요.`,r`$${pr[0]}$
+$${pr[1]}$
+구하는 것: 연립부등식의 해`,r`① 첫째 부등식 ② 둘째 부등식 ③ 공통부분`,
+r`① ${l1}
+② ${l2}
+③ 수직선에서 공통부분을 찾아요.
+${NL(lines)}
+$$\therefore\ ${ans}$$`,r`연립부등식의 해 = 공통부분`,a||"$"+ans+"$",c);
+sy(590,["x+1<6","5x-2<2x-8"],r`$x+1<6$
+$$x<5$$`,r`$5x-2<2x-8$
+$$3x<-6$$
+$$x<-2$$`,"x<-2","(-inf~5);(-inf~-2)");
+sy(591,["2x+3<9",r`4x+1\ge x-2`],r`$2x<6$
+$$x<3$$`,r`$3x\ge-3$
+$$x\ge-1$$`,r`-1\le x<3`,"(-inf~3);[-1~inf)");
+sy(592,["5(x+1)>x+3",r`x+5\le3(x-1)`],r`$5x+5>x+3$
+$$4x>-2$$
+$$x>-\dfrac12$$`,r`$x+5\le3x-3$
+$$-2x\le-8$$
+$$x\ge4$$`,r`x\ge4`,r`(-0.5:-\dfrac12~inf);[4~inf)`);
+sy(593,[r`\dfrac13x-2<\dfrac12x`,"1.3x-3.6>0.7x"],r`(교재 오류 정정: 첫째 식은 $x$ 가 빠진 것으로 보고 풀어요.)
+양변에 $6$ 을 곱하면
+$$2x-12<3x$$
+$$x>-12$$`,r`양변에 $10$ 을 곱하면
+$$13x-36>7x$$
+$$x>6$$`,"x>6","(-12~inf);(6~inf)","",r`교재에 적힌 $\dfrac13-2<\dfrac12$ 그대로 풀어도 항상 참이라 답은 $x>6$ 으로 같아요.`);
+sy(594,[r`0.4(x+1)\le0.2(x+2)`,r`\dfrac x5-\dfrac{x+5}4<-1`],r`양변에 $10$ 을 곱하면
+$$4(x+1)\le2(x+2)$$
+$$x\le0$$`,r`양변에 $20$ 을 곱하면
+$$4x-5(x+5)<-20$$
+$$-x<5$$
+$$x>-5$$`,r`-5<x\le0`,"(-inf~0];(-5~inf)","",r`괄호 앞의 $-$ 를 $x$ 와 $5$ 에 모두 곱해요.`);
+sy(595,[r`4x+7\le-5`,r`2x+10\ge1-x`],r`$4x\le-12$
+$$x\le-3$$`,r`$3x\ge-9$
+$$x\ge-3$$`,"x=-3","(-inf~-3];[-3~inf)","",r`공통부분이 점 하나면 해도 하나예요.`);
+E(596,r`$A\le B<C$ 는 $A\le B$ 와 $B<C$ 로 나눠요.`,r`$x-1\le2x+1<-x-2$ 를 푸는 과정
+구하는 것: (가), (나), (다)`,r`① 두 부등식으로 나누기 ② 각각 풀기 ③ 공통부분`,
+r`① 가운데 식을 두 번 써요.
+$x-1\le2x+1$ 과 $2x+1<-x-2$
+(가) $=2x+1$
+② 첫째를 풀면
+$$-x\le2$$
+$$x\ge-2$$
+(나) $=-2$
+둘째를 풀면
+$$3x<-3$$
+$$x<-1$$
+(다) $=-1$
+③ 
+${NL("[-2~inf);(-inf~-1)")}
+$$\therefore\ -2\le x<-1$$`,r`가운데 식을 양쪽에 한 번씩`,r`(가) $2x+1$
+(나) $-2$
+(다) $-1$`);
+const tri=(n,pr,a1,b1,a2,b2,ans,lines,c)=>E(n,r`$A<B<C$ 는 $A<B$ 와 $B<C$ 로 나눠요.`,r`$${pr}$
+구하는 것: 부등식의 해`,r`① 왼쪽 부등식 ② 오른쪽 부등식 ③ 공통부분`,
+r`① $${a1}$
+${b1}
+② $${a2}$
+${b2}
+③ 
+${NL(lines)}
+$$\therefore\ ${ans}$$`,r`$A<C$ 로 묶어 풀면 안 된다`,"$"+ans+"$",c);
+tri(597,r`2\le3x-4<4x-10`,r`2\le3x-4`,r`$$x\ge2$$`,"3x-4<4x-10",r`$$-x<-6$$
+$$x>6$$`,"x>6","[2~inf);(6~inf)");
+tri(598,"3x-1<2x+3<7x-2","3x-1<2x+3",r`$$x<4$$`,"2x+3<7x-2",r`$$-5x<-5$$
+$$x>1$$`,"1<x<4","(-inf~4);(1~inf)");
+tri(599,r`3x+1\le2x+5<3`,r`3x+1\le2x+5`,r`$$x\le4$$`,"2x+5<3",r`$$x<-1$$`,"x<-1","(-inf~4];(-inf~-1)",r`교재 오류 정정: 가운데의 $2z+5$ 는 $2x+5$ 로 보고 풀었어요.`);
+tri(600,r`2x-1\le3x+4\le x+8`,r`2x-1\le3x+4`,r`$$x\ge-5$$`,r`3x+4\le x+8`,r`$$x\le2$$`,r`-5\le x\le2`,"[-5~inf);(-inf~2]");
+// 601~609 절댓값 (상수와 비교)
+const R1=r`$|X|<a$ 는 $-a<X<a$`,R2=r`$|X|>a$ 는 $X<-a$ 또는 $X>a$`;
+const av=(n,pr,rule,open,steps,ans,line,c)=>E(n,rule,r`$${pr}$
+구하는 것: 부등식의 해`,r`① 절댓값 풀기 ② 일차부등식 풀기`,
+r`① 절댓값은 $0$ 에서의 거리예요.
+$$${open}$$
+② ${steps}
+${NL(line)}`,rule,ans,c);
+av(601,"|x|<4",R1,"-4<x<4",r`$0$ 에서 거리가 $4$ 보다 가까운 수예요.`,r`$-4<x<4$`,"(-4~4)");
+av(602,r`|x|\ge5`,R2,r`x\le-5\ \text{또는}\ x\ge5`,r`$0$ 에서 거리가 $5$ 이상인 수예요.`,r`$x\le-5$ 또는 $x\ge5$`,"(-inf~-5]U[5~inf)");
+av(603,"|x-2|<3",R1,"-3<x-2<3",r`각 변에 $2$ 를 더해요.
+$$-1<x<5$$`,r`$-1<x<5$`,"(-1~5)");
+av(604,"|x+1|>6",R2,r`x+1<-6\ \text{또는}\ x+1>6`,r`$1$ 을 넘겨요.
+$$x<-7\ \text{또는}\ x>5$$`,r`$x<-7$ 또는 $x>5$`,"(-inf~-7)U(5~inf)");
+av(605,r`|6-5x|\le4`,R1,r`-4\le6-5x\le4`,r`각 변에서 $6$ 을 빼요.
+$$-10\le-5x\le-2$$
+$-5$ 로 나누면 방향이 바뀌어요.
+$$\dfrac25\le x\le2$$`,r`$\dfrac25\le x\le2$`,r`[0.4:\dfrac25~2]`);
+av(606,r`|3x+2|\ge5`,R2,r`3x+2\le-5\ \text{또는}\ 3x+2\ge5`,r`각각 풀어요.
+$$x\le-\dfrac73\ \text{또는}\ x\ge1$$`,r`$x\le-\dfrac73$ 또는 $x\ge1$`,r`(-inf~-2.33:-\dfrac73]U[1~inf)`);
+av(607,"|5-x|<4",R1,"-4<5-x<4",r`각 변에서 $5$ 를 빼면
+$$-9<-x<-1$$
+$-1$ 을 곱하면
+$$1<x<9$$`,r`$1<x<9$`,"(1~9)",r`$|5-x|=|x-5|$ 로 바꿔 풀면 더 쉬워요.`);
+av(608,r`|3x-2|\ge5`,R2,r`3x-2\le-5\ \text{또는}\ 3x-2\ge5`,r`각각 풀어요.
+$$x\le-1\ \text{또는}\ x\ge\dfrac73$$`,r`$x\le-1$ 또는 $x\ge\dfrac73$`,r`(-inf~-1]U[2.33:\dfrac73~inf)`);
+av(609,"1<|4x+1|<6",r`절댓값이 $1$ 과 $6$ 사이`,r`1<4x+1<6\ \text{또는}\ -6<4x+1<-1`,r`(i) $1<4x+1<6$
+$$0<x<\dfrac54$$
+(ii) $-6<4x+1<-1$
+$$-\dfrac74<x<-\dfrac12$$`,r`$-\dfrac74<x<-\dfrac12$ 또는 $0<x<\dfrac54$`,r`(-1.75:-\dfrac74~-0.5:-\dfrac12)U(0~1.25:\dfrac54)`);
+E(610,r`범위 안에서 푼 해만 남겨요.`,r`$|x-1|+|x|<2$ 를 푸는 과정
+구하는 것: 빈칸`,r`① $x<0$ ② $0\le x<1$ ③ $x\ge1$ 풀고 합치기`,
+r`절댓값 안이 $0$ 이 되는 값은 $x=0,\ 1$
+① $x<0$ 일 때
+$$-2x<1\ \Rightarrow\ x>-\dfrac12$$
+$x<0$ 과 겹치면
+$$-\dfrac12<x<0$$
+② $0\le x<1$ 일 때
+$1<2$ 는 항상 참
+$$0\le x<1$$
+③ $x\ge1$ 일 때
+$$x<\dfrac32$$
+$x\ge1$ 과 겹치면
+$$1\le x<\dfrac32$$
+④ 세 범위를 합쳐요.
+${NL(r`(-0.5:-\dfrac12~1.5:\dfrac32)|0;1`)}
+$$\therefore\ -\dfrac12<x<\dfrac32$$`,r`경우끼리는 합치고, 조건과는 겹치는 부분`,r`(i) $-\dfrac12<x<0$
+(ii) $0\le x<1$
+(iii) $1\le x<\dfrac32$
+해: $-\dfrac12<x<\dfrac32$`,r`교재 오류 정정: (i)의 왼쪽 끝은 등호가 없는 $-\dfrac12<x<0$ 이에요.`);
+E(611,r`$x=-1,\ 4$ 를 기준으로 나눠요.`,r`$|x+1|-|x-4|<3$
+(1) $x<-1$
+(2) $-1\le x<4$
+(3) $x\ge4$
+(4) 전체 해`,r`① 작은 범위부터 절댓값 없애기 ② 각 범위의 해 ③ 합치기`,
+r`(1) $x<-1$ 일 때
+$$-(x+1)+(x-4)<3$$
+$$-5<3\quad(\text{항상 참})$$
+$$x<-1$$
+(2) $-1\le x<4$ 일 때
+$$(x+1)+(x-4)<3$$
+$$x<3$$
+$$-1\le x<3$$
+(3) $x\ge4$ 일 때
+$$(x+1)-(x-4)<3$$
+$$5<3\quad(\text{거짓})$$
+해가 없어요.
+(4) 합치면
+${NL("(-inf~3)|-1;4")}
+$$\therefore\ x<3$$`,r`항상 참이면 그 범위 전체, 거짓이면 해 없음`,r`(1) $x<-1$
+(2) $-1\le x<3$
+(3) 해 없음
+(4) $x<3$`);
+// 612~617 해의 조건
+const no=(n,p,l1,l2,cond,line,ans,a)=>E(n,r`두 해를 구한 뒤 겹치지 않게 해요.`,p,r`① 각각 풀기 ② 수직선에서 겹치지 않을 조건`,
+r`① ${l1}
+${l2}
+② 겹치는 부분이 없어야 해요.
+${NL(line)}
+$$${cond}$$
+끝점이 같으면 그 점이 해가 되므로 등호는 안 돼요.
+$$\therefore\ ${ans}$$`,r`해가 없다 ⇔ 공통부분이 없다`,a,r`등호를 넣을지는 끝점을 직접 넣어 확인해요.`);
+no(612,r`$3x-7\le5$
+$x+4\ge2a$
+해가 **없을** 때
+구하는 것: $a$ 의 범위`,r`$$x\le4$$`,r`$$x\ge2a-4$$`,"2a-4>4",r`(-inf~4];[6:2a-4~inf)`,"a>4",r`⑤ $a>4$`);
+no(613,r`$4x-3\le13$
+$x+5\ge3a$
+해가 **없을** 때
+구하는 것: $a$ 의 범위`,r`$$x\le4$$`,r`$$x\ge3a-5$$`,"3a-5>4",r`(-inf~4];[6:3a-5~inf)`,"a>3",r`④ $a>3$`);
+E(614,r`두 부등식으로 나눈 뒤 겹치게 해요.`,r`$3x-4\le2x+1<5x-a$ 가 해를 가짐
+구하는 것: $a$ 의 범위`,r`① 각각 풀기 ② 겹칠 조건`,
+r`① $3x-4\le2x+1$
+$$x\le5$$
+$2x+1<5x-a$
+$$x>\dfrac{a+1}3$$
+② 겹치는 부분이 있어야 해요.
+${NL(r`(-inf~5];(2:\dfrac{a+1}3~inf)`)}
+$$\dfrac{a+1}3<5$$
+$$\therefore\ a<14$$`,r`해가 있다 ⇔ 공통부분이 있다`,r`$a<14$`,r`$a=14$ 이면 $x\le5$ 와 $x>5$ 라 겹치지 않아요.`);
+E(615,r`두 부등식으로 나눠요.`,r`$\dfrac{8x+5}3<3x+2<2x-a$ 가 해를 가짐
+구하는 것: $a$ 의 범위`,r`① 각각 풀기 ② 겹칠 조건`,
+r`① $\dfrac{8x+5}3<3x+2$
+$$8x+5<9x+6$$
+$$x>-1$$
+$3x+2<2x-a$
+$$x<-a-2$$
+② 
+${NL("(-1~inf);(-inf~2:-a-2)")}
+$$-a-2>-1$$
+$$\therefore\ a<-1$$`,r`해가 있다 ⇔ 공통부분이 있다`,r`② $a<-1$`);
+E(616,r`정수 $2$개가 무엇인지 먼저 정해요.`,r`$0.4(x+1)>x-2$
+$2x+a<3x+1$
+정수 $x$ 가 $2$개
+구하는 것: $a$ 의 범위`,r`① 각각 풀기 ② 정수 $2$개 ③ 끝값의 범위`,
+r`① $10$ 을 곱하면
+$$4x+4>10x-20\ \Rightarrow\ x<4$$
+둘째에서
+$$x>a-1$$
+② $a-1<x<4$ 의 정수는 $3,\ 2$
+③ $2$ 는 들어가고 $1$ 은 빠져야 해요.
+${NL("(1.6:a-1~4)|1;2;3")}
+$$1\le a-1<2$$
+$$\therefore\ 2\le a<3$$`,r`정수 개수 → 끝값이 놓일 위치`,r`④ $2\le a<3$`,r`$a-1=1$ 이면 $x>1$ 이라 $1$ 이 빠져서 괜찮아요.`);
+E(617,r`$5$ 와 $6$ 만 들어가게 양 끝을 정해요.`,r`$3k+2\le x<2k+5$ 의 정수가 $5,\ 6$ 뿐
+구하는 것: $k$ 의 범위`,r`① 왼쪽 끝 ② 오른쪽 끝 ③ 공통부분`,
+r`${NL("[4.6:3k+2~6.6:2k+5)|4;5;6;7")}
+① 왼쪽 끝: $5$ 는 포함, $4$ 는 제외
+$$4<3k+2\le5$$
+$$\dfrac23<k\le1$$
+② 오른쪽 끝: $6$ 은 포함, $7$ 은 제외
+$$6<2k+5\le7$$
+$$\dfrac12<k\le1$$
+③ 공통부분
+$$\therefore\ \dfrac23<k\le1$$`,r`양 끝을 따로 조건 세우기`,r`③ $\dfrac23<k\le1$`);
+E(618,R1,r`$|4x-3|<9$ 의 해 $a<x<b$
+구하는 것: $ab$`,r`① 절댓값 풀기 ② 비교`,
+r`① $-9<4x-3<9$
+$$-6<4x<12$$
+$$-\dfrac32<x<3$$
+② $a=-\dfrac32,\ b=3$
+$$\therefore\ ab=-\dfrac92$$`,R1,r`① $-\dfrac92$`);
+E(619,r`양변을 $2$ 로 먼저 나눠요.`,r`$2|3x-1|\ge1$
+구하는 것: $x$ 의 범위`,r`① 정리 ② 절댓값 풀기`,
+r`① $|3x-1|\ge\dfrac12$
+② $3x-1\le-\dfrac12$ 또는 $3x-1\ge\dfrac12$
+$$x\le\dfrac16\ \text{또는}\ x\ge\dfrac12$$
+${NL(r`(-inf~0.17:\dfrac16]U[0.5:\dfrac12~inf)`)}`,R2,r`$x\le\dfrac16$ 또는 $x\ge\dfrac12$`);
+E(620,R1,r`$|x-2a|<b$ 의 해 $-4<x<6$
+구하는 것: $2ab$`,r`① 절댓값 풀기 ② 계수 비교`,
+r`① $-b<x-2a<b$
+$$2a-b<x<2a+b$$
+② 비교하면
+$$2a-b=-4$$
+$$2a+b=6$$
+$$a=\dfrac12,\quad b=5$$
+$$\therefore\ 2ab=5$$`,r`해의 양 끝과 비교`,r`③ $5$`);
+E(621,R2,r`$|x-1|\ge a$ 의 해가 $x\le-1$ 또는 $x\ge b$
+$a$ 는 양수
+구하는 것: $a+b$`,r`① 절댓값 풀기 ② 비교`,
+r`① $x-1\le-a$ 또는 $x-1\ge a$
+$$x\le1-a\ \text{또는}\ x\ge1+a$$
+② 비교하면
+$$1-a=-1\ \Rightarrow\ a=2$$
+$$b=1+a=3$$
+$$\therefore\ a+b=5$$`,r`해의 끝점과 비교`,r`$5$`);
+E(622,r`절댓값을 풀고 자연수를 세어요.`,r`$|8-3x|>11$
+구하는 것: $10$ 이하의 자연수 $x$ 의 개수`,r`① 절댓값 풀기 ② 자연수 세기`,
+r`① $8-3x>11$ 또는 $8-3x<-11$
+$$x<-1\ \text{또는}\ x>\dfrac{19}3$$
+② $\dfrac{19}3=6.33\cdots$
+$10$ 이하의 자연수는 $7,8,9,10$
+$$\therefore\ 4\text{개}$$`,R2,r`$4$`);
+E(623,R1,r`$|x-a|\le2$ 의 해 $-1\le x\le b$
+구하는 것: $ab$`,r`① 절댓값 풀기 ② 비교`,
+r`① $a-2\le x\le a+2$
+② $a-2=-1$ 에서 $a=1$
+$$b=a+2=3$$
+$$\therefore\ ab=3$$`,r`해의 양 끝과 비교`,r`⑤ $3$`);
+E(624,r`$a<0$ 이라 나눌 때 방향이 바뀌어요.`,r`$|ax+3|>b$ 의 해가 $x<1$ 또는 $x>4$
+$a<0$
+구하는 것: $a+b$`,r`① 절댓값 풀기 ② $a<0$ 으로 나누기 ③ 비교`,
+r`① $ax+3<-b$ 또는 $ax+3>b$
+② $a<0$ 이므로 방향이 바뀌어요.
+$$x>\dfrac{-b-3}{a}\ \text{또는}\ x<\dfrac{b-3}{a}$$
+③ 비교하면
+$$\dfrac{b-3}a=1,\quad\dfrac{-b-3}a=4$$
+두 식을 더하면
+$$-\dfrac6a=5\ \Rightarrow\ a=-\dfrac65$$
+$$b=a+3=\dfrac95$$
+$$\therefore\ a+b=\dfrac35$$`,r`음수로 나누면 작은 쪽, 큰 쪽이 바뀐다`,r`$\dfrac35$`,r`$a<0$ 조건을 꼭 써요.`);
+// 절댓값 1개: 크거나 같은 범위부터
+const one=(n,p,h,c0,r1,r2,line,fin,a,c)=>E(n,h,p,r`① 절댓값 안 $\ge0$ ② 절댓값 안 $<0$ ③ 합치기`,
+r`① $${c0[0]}$ 일 때
+${r1}
+② $${c0[1]}$ 일 때
+${r2}
+③ 두 경우를 합쳐요.
+${NL(line)}
+$$\therefore\ ${fin}$$`,r`경우를 나누면 범위와 겹치는 부분만`,a,c);
+const HA=r`절댓값 안이 $0$ 이 되는 값을 기준으로 나눠요.`;
+one(625,r`$|3x-2|\le x+6$ 의 해 $a\le x\le b$
+구하는 것: $a+b$`,HA,[r`x\ge\dfrac23`,r`x<\dfrac23`],r`$$3x-2\le x+6$$
+$$x\le4$$
+$$\dfrac23\le x\le4$$`,r`$$-3x+2\le x+6$$
+$$x\ge-1$$
+$$-1\le x<\dfrac23$$`,"[-1~4]",r`-1\le x\le4,\quad a+b=3`,r`③ $3$`);
+one(626,r`$|1-x|<4x-1$ 의 해 $x>k$
+구하는 것: $k$`,HA,[r`x\ge1`,r`x<1`],r`$|1-x|=x-1$
+$$x-1<4x-1$$
+$$x>0$$
+$$x\ge1$$`,r`$|1-x|=1-x$
+$$1-x<4x-1$$
+$$x>\dfrac25$$
+$$\dfrac25<x<1$$`,r`(0.4:\dfrac25~inf)|1`,r`x>\dfrac25,\quad k=\dfrac25`,r`② $\dfrac25$`);
+one(627,r`$2|x-3|+x\ge9$
+구하는 것: 자연수 $x$ 의 최솟값`,HA,[r`x\ge3`,r`x<3`],r`$$2(x-3)+x\ge9$$
+$$x\ge5$$`,r`$$-2(x-3)+x\ge9$$
+$$x\le-3$$`,"(-inf~-3]U[5~inf)",r`(\text{최솟값})=5`,r`⑤ $5$`,r`$x\le-3$ 에는 자연수가 없어요.`);
+one(628,r`$|3x-1|-5\le x$ 의 해 $a\le x\le b$
+구하는 것: $a-b$`,HA,[r`x\ge\dfrac13`,r`x<\dfrac13`],r`$$3x-6\le x$$
+$$\dfrac13\le x\le3$$`,r`$$-3x-4\le x$$
+$$-1\le x<\dfrac13$$`,"[-1~3]",r`-1\le x\le3,\quad a-b=-4`,r`① $-4$`);
+one(629,r`$|3-x|\le10-x$
+구하는 것: 자연수 $x$ 의 개수`,HA,[r`x\ge3`,r`x<3`],r`$$x-3\le10-x$$
+$$3\le x\le\dfrac{13}2$$`,r`$$3-x\le10-x$$
+항상 참이므로
+$$x<3$$`,r`(-inf~6.5:\dfrac{13}2]`,r`x\le\dfrac{13}2,\quad 6\text{개}`,r`④ $6$`,r`자연수는 $1$ 부터 $6$ 까지예요.`);
+// 절댓값 2개: 작은 범위부터
+const two=(n,h,p,cs,line,fin,a,c,head)=>E(n,h,p,r`① 기준값 찾기 ② 작은 범위부터 풀기 ③ 합치기`,
+(head||"")+cs+r`
+합치면
+${NL(line)}
+$$\therefore\ ${fin}$$`,r`작은 범위부터 ①②③`,a,c);
+two(630,HA,r`$|x-2|+|x|<4$ 의 해 $a<x<b$
+구하는 것: $b-a$`,r`① $x<0$ 일 때
+$$-(x-2)-x<4$$
+$$x>-1$$
+$$-1<x<0$$
+② $0\le x<2$ 일 때
+$$-(x-2)+x<4$$
+$2<4$ 는 항상 참
+$$0\le x<2$$
+③ $x\ge2$ 일 때
+$$(x-2)+x<4$$
+$$2\le x<3$$`,"(-1~3)|0;2",r`-1<x<3,\quad b-a=4`,r`$4$`);
+two(631,r`$x=\dfrac23,\ \dfrac72$ 를 기준으로 나눠요.`,r`$|3x-2|\ge|2x-7|$ 의 해가 $x\le a$ 또는 $x\ge b$
+구하는 것: $ab$`,r`① $x<\dfrac23$ 일 때
+$$-(3x-2)\ge-(2x-7)$$
+$$x\le-5$$
+② $\dfrac23\le x<\dfrac72$ 일 때
+$$3x-2\ge-(2x-7)$$
+$$\dfrac95\le x<\dfrac72$$
+③ $x\ge\dfrac72$ 일 때
+$$3x-2\ge2x-7$$
+$$x\ge-5$$
+이므로
+$$x\ge\dfrac72$$`,r`(-inf~-5]U[1.8:\dfrac95~inf)`,r`a=-5,\ b=\dfrac95,\quad ab=-9`,r`$-9$`);
+two(632,HA,r`$|x-1|+3|x+1|<8$
+구하는 것: 정수 $x$ 의 합`,r`① $x<-1$ 일 때
+$$-(x-1)-3(x+1)<8$$
+$$-\dfrac52<x<-1$$
+② $-1\le x<1$ 일 때
+$$-(x-1)+3(x+1)<8$$
+$x<2$ 이므로
+$$-1\le x<1$$
+③ $x\ge1$ 일 때
+$$(x-1)+3(x+1)<8$$
+$$1\le x<\dfrac32$$`,r`(-2.5:-\dfrac52~1.5:\dfrac32)|-1;1`,r`-\dfrac52<x<\dfrac32,\quad (-2)+(-1)+0+1=-2`,r`① $-2$`);
+two(633,r`$\sqrt{A^2}=|A|$`,r`$|x-2|+\sqrt{(x+1)^2}<x+3$
+구하는 것: $x$ 의 범위`,r`① $x<-1$ 일 때
+$$-(x-2)-(x+1)<x+3$$
+$x>-\dfrac23$ 이라 범위에 안 맞아요.
+② $-1\le x<2$ 일 때
+$$-(x-2)+(x+1)<x+3$$
+$$0<x<2$$
+③ $x\ge2$ 일 때
+$$(x-2)+(x+1)<x+3$$
+$$2\le x<4$$`,"(0~4)|-1;2","0<x<4",r`$0<x<4$`,"",r`$\sqrt{(x+1)^2}=|x+1|$ 이므로
+$$|x-2|+|x+1|<x+3$$
+`);
+two(634,HA,r`$|x|+|x-3|\ge5$ 의 해가 $x\le a$ 또는 $x\ge b$
+구하는 것: $a+b$`,r`① $x<0$ 일 때
+$$-x-(x-3)\ge5$$
+$$x\le-1$$
+② $0\le x<3$ 일 때
+$$x-(x-3)\ge5$$
+$3\ge5$ 는 거짓
+③ $x\ge3$ 일 때
+$$x+(x-3)\ge5$$
+$$x\ge4$$`,"(-inf~-1]U[4~inf)|0;3",r`a=-1,\ b=4,\quad a+b=3`,r`$3$`);
+two(635,r`$x=-1,\ \dfrac34$ 를 기준으로 나눠요.`,r`$4|x+1|-|4x-3|\le-7$ 의 해가 $5x+k\le1$ 의 해와 같음
+구하는 것: $k$`,r`① $x<-1$ 일 때
+$$-4(x+1)+(4x-3)\le-7$$
+$-7\le-7$ 은 항상 참
+$$x<-1$$
+② $-1\le x<\dfrac34$ 일 때
+$$4(x+1)+(4x-3)\le-7$$
+$$x\le-1$$
+$$x=-1$$
+③ $x\ge\dfrac34$ 일 때
+$$4(x+1)-(4x-3)\le-7$$
+$7\le-7$ 은 거짓`,"(-inf~-1]",r`x\le-1`+r`,\quad \dfrac{1-k}5=-1,\quad k=6`,r`③ $6$`);
+two(636,r`$\sqrt{x^2-4x+4}=|x-2|$`,r`$|x+1|+\sqrt{x^2-4x+4}<x+2$
+구하는 것: 해`,r`① $x<-1$ 일 때
+$$-(x+1)-(x-2)<x+2$$
+$x>-\dfrac13$ 이라 해가 없어요.
+② $-1\le x<2$ 일 때
+$$(x+1)-(x-2)<x+2$$
+$$1<x<2$$
+③ $x\ge2$ 일 때
+$$(x+1)+(x-2)<x+2$$
+$$2\le x<3$$`,"(1~3)|-1;2","1<x<3",r`③ $1<x<3$`,"",r`$\sqrt{x^2-4x+4}=\sqrt{(x-2)^2}=|x-2|$
+`);
+// 637~649 그래프 읽기
+E(637,r`정리한 뒤 $x^2$ 항이 남는지 봐요.`,r`ㄱ. $-2x^2-3<x(1-2x)$
+ㄴ. $x^2-x>2x+1$
+ㄷ. $4(x^2+1)\ge2(x^2-1)+2x^2$
+ㄹ. $x(x+1)-x\le1$
+구하는 것: 이차부등식인 것`,r`① 한쪽으로 모으기 ② $x^2$ 항 확인`,
+r`ㄱ. 정리하면
+$$-x-3<0$$
+일차부등식
+ㄴ. 
+$$x^2-3x-1>0$$
+이차부등식
+ㄷ. 
+$$6\ge0$$
+이차부등식이 아님
+ㄹ. 
+$$x^2-1\le0$$
+이차부등식
+$$\therefore\ \text{ㄴ, ㄹ}$$`,r`모두 이항한 뒤 판단`,r`ㄴ, ㄹ`);
+const F1=()=>PR(1,-3,-1);
+const fg=(n,p,s,a,g)=>E(n,r`그래프가 $x$ 축보다 위면 $+$, 아래면 $-$`,p,r`① $x$ 절편 ② $x$ 축 위·아래 보기`,s,r`부등식의 해 = 조건에 맞는 $x$ 의 범위`,a,"",g);
+const G638=r`그래프가 $x$ 축과 만나는 점은 $x=-3,\ -1$
+@G`;
+fg(638,r`$y=f(x)$ 의 그래프: 아래로 볼록, $x$ 절편 $-3,\ -1$
+구하는 것: $f(x)>0$ 의 해`,G638+r`
+$x$ 축보다 **위**에 있는 부분
+${NL("(-inf~-3)U(-1~inf)")}
+$$x<-3\ \text{또는}\ x>-1$$`,r`$x<-3$ 또는 $x>-1$`,F1());
+fg(639,r`$y=f(x)$ 의 $x$ 절편 $-3,\ -1$ (아래로 볼록)
+구하는 것: $f(x)<0$ 의 해`,G638+r`
+$x$ 축보다 **아래**에 있는 부분
+${NL("(-3~-1)")}
+$$-3<x<-1$$`,r`$-3<x<-1$`,F1());
+fg(640,r`$y=f(x)$ 의 $x$ 절편 $-3,\ -1$ (아래로 볼록)
+구하는 것: $f(x)\ge0$ 의 해`,G638+r`
+위에 있거나 만나는 부분
+${NL("(-inf~-3]U[-1~inf)")}
+$$x\le-3\ \text{또는}\ x\ge-1$$`,r`$x\le-3$ 또는 $x\ge-1$`,F1());
+fg(641,r`$y=f(x)$ 의 $x$ 절편 $-3,\ -1$ (아래로 볼록)
+구하는 것: $f(x)\le0$ 의 해`,G638+r`
+아래에 있거나 만나는 부분
+${NL("[-3~-1]")}
+$$-3\le x\le-1$$`,r`$-3\le x\le-1$`,F1());
+const G2=()=>({h:"x",v:"y",x:[-4.2,3.2],c:[[x=>4-x*x,-3.3,3],[x=>2*x+1,-3.6,2]],pt:[[-2,0,"-2"],[2,0,"2"],[-3,-5,"-3"],[1,3,"1"]]});
+const T2=r`포물선 $y=ax^2+bx+c$ 와 직선 $y=mx+n$
+(파란색이 직선)
+@G
+$x$ 절편은 $-2,\ 2$
+교점의 $x$ 좌표는 $-3,\ 1$`;
+const gl=(n,q,s,a)=>E(n,r`방정식은 만나는 점, 부등식은 위·아래를 봐요.`,r`$y=ax^2+bx+c$ 는 위로 볼록, $x$ 절편 $-2,\ 2$
+직선 $y=mx+n$ 과의 교점의 $x$ 좌표 $-3,\ 1$
+구하는 것: ${q}`,r`① 필요한 점 고르기 ② 그래프에서 읽기`,T2+"\n"+s,r`$x$ 축과 비교할지, 직선과 비교할지 먼저 정한다`,a,"",G2());
+gl(642,r`$ax^2+bx+c=0$ 의 해`,r`$=0$ → $x$ 축과 만나는 점의 $x$ 좌표 (**실근**)
+$$x=-2\ \text{또는}\ x=2$$`,r`$x=-2$ 또는 $x=2$`);
+gl(643,r`$ax^2+bx+c=mx+n$ 의 해`,r`포물선과 직선의 교점의 $x$ 좌표 (**실근**)
+$$x=-3\ \text{또는}\ x=1$$`,r`$x=-3$ 또는 $x=1$`);
+gl(644,r`$ax^2+bx+c\ge0$ 의 해`,r`포물선이 $x$ 축 위에 있거나 만나는 범위
+${NL("[-2~2]")}
+$$-2\le x\le2$$`,r`$-2\le x\le2$`);
+gl(645,r`$ax^2+bx+c\le mx+n$ 의 해`,r`포물선이 직선 **아래**에 있거나 만나는 범위
+${NL("(-inf~-3]U[1~inf)")}
+$$x\le-3\ \text{또는}\ x\ge1$$`,r`$x\le-3$ 또는 $x\ge1$`);
+fg(646,r`$y=f(x)$ 는 아래로 볼록, $x$ 절편 $-1,\ 3$
+구하는 것: $f(x)>0$ 의 해`,r`@G
+$x$ 축보다 위에 있는 부분
+${NL("(-inf~-1)U(3~inf)")}
+$$x<-1\ \text{또는}\ x>3$$`,r`$x<-1$ 또는 $x>3$`,PR(1,-1,3));
+fg(647,r`$y=f(x)$ 는 아래로 볼록, $x$ 절편 $-1,\ 3$
+구하는 것: $f(x)\le0$ 의 해`,r`@G
+$x$ 축보다 아래이거나 만나는 부분
+${NL("[-1~3]")}
+$$-1\le x\le3$$`,r`$-1\le x\le3$`,PR(1,-1,3));
+const P7=x=>(x+5)*(x+1),L7=x=>2.5*x+8.44;
+const G7=(a,b,c,d)=>({h:"x",v:"y",x:[-6.2,2],c:[[P7,-5.9,1],[L7,-5.4,1.2]],pt:[[-5,0,a],[-1,0,c],[-4.3,L7(-4.3),b],[0.8,L7(.8),d]]});
+E(648,r`$x$ 축과 만나는 점만 필요해요.`,r`포물선 $y=ax^2+bx+c$ 의 $x$ 절편 $\alpha,\ \gamma$
+직선 $y=mx+n$ 과의 교점의 $x$ 좌표 $\beta,\ \delta$
+구하는 것: $ax^2+bx+c<0$ 의 해`,r`① $x$ 절편 ② $x$ 축 아래`,
+r`(파란색이 직선)
+@G
+$<0$ → 포물선이 $x$ 축 아래
+$$\alpha<x<\gamma$$`,r`$0$ 과 비교 → $x$ 절편`,r`$\alpha<x<\gamma$`,"",G7(r`\alpha`,r`\beta`,r`\gamma`,r`\delta`));
+E(649,r`직선과 비교하니 교점이 필요해요.`,r`포물선 $y=ax^2+bx+c$ 의 $x$ 절편 $\alpha,\ \gamma$
+직선 $y=mx+n$ 과의 교점의 $x$ 좌표 $\beta,\ \delta$
+구하는 것: $ax^2+bx+c\ge mx+n$ 의 해`,r`① 교점 ② 포물선이 위인 곳`,
+r`(파란색이 직선)
+@G
+포물선이 직선보다 위이거나 만나는 범위
+$$x\le\beta\ \text{또는}\ x\ge\delta$$`,r`직선과 비교 → 교점의 $x$ 좌표`,r`$x\le\beta$ 또는 $x\ge\delta$`,"",G7(r`\alpha`,r`\beta`,r`\gamma`,r`\delta`));
+// 650~655
+const bs=(n,fn,eq,g,q,s,a,k)=>E(n,r`그래프가 $x$ 축 위인지 아래인지 봐요.`,r`$y=${fn}$ 의 그래프 이용
+$${q}$ 의 해`,r`① 그래프 확인 ② 해 읽기`,
+r`① $${eq}$
+@G
+② ${s}`,k,a,"",g);
+const K1=r`$>0$ 은 $x$ 축 위, $<0$ 은 $x$ 축 아래`,K2=r`중근이면 $x$ 축에 접한다`,K3=r`$x$ 축과 안 만나면 항상 위`;
+bs(650,"x^2-8x+15",r`x^2-8x+15=(x-3)(x-5)`,PR(1,3,5),"x^2-8x+15>0",r`$x$ 축보다 위인 부분
+$$x<3\ \text{또는}\ x>5$$`,r`$x<3$ 또는 $x>5$`,K1);
+bs(651,"x^2-8x+15",r`x^2-8x+15=(x-3)(x-5)`,PR(1,3,5),r`x^2-8x+15\le0`,r`아래이거나 만나는 부분
+$$3\le x\le5$$`,r`$3\le x\le5$`,K1);
+const G4=PV(1,2,0,[[2,0,"2"]]);
+bs(652,"x^2-4x+4",r`x^2-4x+4=(x-2)^2`,G4,"x^2-4x+4>0",r`$x=2$ 에서만 $0$, 나머지는 모두 위
+$x\ne2$ 인 모든 실수`,r`$x\ne2$ 인 모든 실수`,K2);
+bs(653,"x^2-4x+4",r`x^2-4x+4=(x-2)^2`,G4,r`x^2-4x+4\le0`,r`아래인 부분은 없고 $x=2$ 에서 만나요.
+$$x=2$$`,r`$x=2$`,K2);
+const G5={h:"x",v:"y",x:[-2.5,1.5],c:[[x=>2*x*x+2*x+1,-1.8,.8]],pt:[]};
+bs(654,"2x^2+2x+1",r`2x^2+2x+1=2\left(x+\dfrac12\right)^2+\dfrac12`,G5,"2x^2+2x+1<0",r`그래프가 항상 $x$ 축 위라서
+해가 없어요.`,r`해가 없다.`,K3);
+bs(655,"2x^2+2x+1",r`2x^2+2x+1=2\left(x+\dfrac12\right)^2+\dfrac12`,G5,r`2x^2+2x+1\ge0`,r`항상 위에 있어요.
+해는 모든 실수`,r`모든 실수`,K3);
+// 656~670
+const q2=(n,pr,work,ans,line,a,g,c)=>E(n,r`$x$ 축과 만나는 점부터 구해요.`,r`$${pr}$
+구하는 것: 부등식의 해`,r`① 인수분해 또는 완전제곱식 ② 그래프 ③ 해`,
+r`① ${work}
+@G
+② ${ans}`+(line?"\n"+NL(line):""),r`$(x-\alpha)(x-\beta)<0$ 은 사이, $>0$ 은 바깥 $(\alpha<\beta)$`,a,c,g);
+q2(656,r`(x-2)(x-7)\ge0`,r`$x$ 절편은 $2,\ 7$`,r`$\ge0$ 이므로 바깥쪽 (끝 포함)
+$$x\le2\ \text{또는}\ x\ge7$$`,"(-inf~2]U[7~inf)",r`$x\le2$ 또는 $x\ge7$`,PR(1,2,7));
+q2(657,"(x+5)(x-1)<0",r`$x$ 절편은 $-5,\ 1$`,r`$<0$ 이므로 사이
+$$-5<x<1$$`,"(-5~1)",r`$-5<x<1$`,PR(1,-5,1));
+q2(658,r`(x-9)^2\ge0`,r`$x=9$ 에서 $x$ 축에 접해요.`,r`제곱은 항상 $0$ 이상
+해는 모든 실수`,"",r`모든 실수`,PV(1,9,0,[[9,0,"9"]]));
+q2(659,"(2x+1)^2<0",r`$x=-\dfrac12$ 에서 접해요.`,r`제곱은 음수가 될 수 없어요.
+해가 없어요.`,"",r`해가 없다.`,PV(4,-.5,0,[[-.5,0,r`-\dfrac12`]]));
+q2(660,r`(x+1)^2+3\ge0`,r`꼭짓점 $(-1,\,3)$`,r`항상 $3$ 이상이므로
+해는 모든 실수`,"",r`모든 실수`,PV(1,-1,3,[[-1,3,r`(-1,\,3)`]]));
+q2(661,"(3x-4)^2+1<0",r`최솟값이 $1$`,r`항상 $1$ 이상이라 음수가 안 돼요.
+해가 없어요.`,"",r`해가 없다.`,PV(1,4/3,1,[]));
+q2(662,"x^2-5x+6<0",r`$(x-2)(x-3)<0$`,r`$$2<x<3$$`,"(2~3)",r`$2<x<3$`,PR(1,2,3));
+q2(663,r`-3x^2+10x-3\le0`,r`양변에 $-1$ 을 곱하면 방향이 바뀌어요.
+$$3x^2-10x+3\ge0$$
+$$(3x-1)(x-3)\ge0$$`,r`$$x\le\dfrac13\ \text{또는}\ x\ge3$$`,r`(-inf~0.33:\dfrac13]U[3~inf)`,r`$x\le\dfrac13$ 또는 $x\ge3$`,PR(3,1/3,3,r`\dfrac13`,"3"),r`$x^2$ 의 계수를 양수로 만들면 쉬워요.`);
+q2(664,"x^2-6x+9>0",r`$(x-3)^2>0$`,r`$x=3$ 일 때만 $0$ 이라 안 돼요.
+$x\ne3$ 인 모든 실수`,"(-inf~3)U(3~inf)",r`$x\ne3$ 인 모든 실수`,PV(1,3,0,[[3,0,"3"]]));
+q2(665,r`-x^2+2x-1\ge0`,r`$-1$ 을 곱하면
+$$(x-1)^2\le0$$`,r`제곱이 $0$ 이하이려면
+$$x=1$$`,"",r`$x=1$`,PV(1,1,0,[[1,0,"1"]]));
+q2(666,"x^2+6x+11>0",r`$(x+3)^2+2>0$`,r`항상 $2$ 이상이므로
+해는 모든 실수`,"",r`모든 실수`,PV(1,-3,2,[[-3,2,r`(-3,\,2)`]]));
+q2(667,r`-x^2-x-1\ge0`,r`$-1$ 을 곱하면
+$$x^2+x+1\le0$$
+$$\left(x+\dfrac12\right)^2+\dfrac34\le0$$`,r`항상 양수라 해가 없어요.`,"",r`해가 없다.`,PV(1,-.5,.75,[]));
+q2(668,"x^2+3x-4<0",r`$(x+4)(x-1)<0$`,r`$$-4<x<1$$`,"(-4~1)",r`$-4<x<1$`,PR(1,-4,1));
+q2(669,r`2x^2-7x+3\ge0`,r`$(2x-1)(x-3)\ge0$`,r`$$x\le\dfrac12\ \text{또는}\ x\ge3$$`,r`(-inf~0.5:\dfrac12]U[3~inf)`,r`$x\le\dfrac12$ 또는 $x\ge3$`,PR(2,.5,3,r`\dfrac12`,"3"));
+q2(670,r`x^2+2x+1\ge0`,r`$(x+1)^2\ge0$`,r`항상 성립하므로
+해는 모든 실수`,"",r`모든 실수`,PV(1,-1,0,[[-1,0,"-1"]]));
+// 671~677 부등식 만들기
+const mk=(n,sol,base,exp,ans,why)=>E(n,why,r`해가 $${sol}$
+$x^2$ 의 계수 $1$
+구하는 것: 이차부등식`,r`① 인수 꼴로 쓰기 ② 전개`,
+r`① ${why}
+$$${base}$$
+② 전개하면
+$$${exp}$$`,r`사이 → $(x-\alpha)(x-\beta)<0$, 바깥 → $>0$`,"$"+ans+"$");
+const IN=r`해가 두 수의 **사이**이면 $<$`,OUT=r`해가 두 수의 **바깥**이면 $>$`;
+mk(671,"1<x<3","(x-1)(x-3)<0","x^2-4x+3<0","x^2-4x+3<0",IN);
+mk(672,r`x\le-2$ 또는 $x\ge9`,r`(x+2)(x-9)\ge0`,r`x^2-7x-18\ge0`,r`x^2-7x-18\ge0`,OUT);
+mk(673,"-1<x<7","(x+1)(x-7)<0","x^2-6x-7<0","x^2-6x-7<0",IN);
+mk(674,r`x<-2$ 또는 $x>4`,"(x+2)(x-4)>0","x^2-2x-8>0","x^2-2x-8>0",OUT);
+mk(675,r`-3\le x\le1`,r`(x+3)(x-1)\le0`,r`x^2+2x-3\le0`,r`x^2+2x-3\le0`,IN);
+mk(676,r`x\ne5` + "","(x-5)^2>0","x^2-10x+25>0","x^2-10x+25>0",r`$x=5$ 만 빼고 모두 → 완전제곱식 $>0$`);
+mk(677,"x=-2",r`(x+2)^2\le0`,r`x^2+4x+4\le0`,r`x^2+4x+4\le0`,r`해가 하나 → 완전제곱식 $\le0$`);
+// 678~683 항상 성립
+const al=(n,pr,cond,work,ans,k,c,h)=>E(n,h||r`그래프가 $x$ 축과 어떻게 만나야 할까요?`,r`모든 실수 $x$ 에서 $${pr}$
+구하는 것: $k$ 의 범위`,r`① 그래프의 조건 ② 판별식 ③ $k$`,
+r`① ${cond}
+② ${work}
+③ 
+$$\therefore\ ${ans}$$`,k,"$"+ans+"$",c);
+const UP=r`항상 양수 ⇔ $x^2$ 계수 $>0$, $D<0$`,UP0=r`항상 $\ge0$ ⇔ $x^2$ 계수 $>0$, $D\le0$`;
+al(678,"x^2-kx+k+3>0",r`아래로 볼록한 포물선이 $x$ 축과 **안 만나야** 해요.
+$$D<0$$`,r`$$D=k^2-4(k+3)<0$$
+$$(k-6)(k+2)<0$$`,"-2<k<6",UP);
+al(679,r`-x^2+kx-4\le0`,r`양변에 $-1$ 을 곱하면
+$$x^2-kx+4\ge0$$
+접하거나 안 만나면 돼요. $D\le0$`,r`$$D=k^2-16\le0$$
+$$(k-4)(k+4)\le0$$`,r`-4\le k\le4`,UP0);
+al(680,r`kx^2+3kx+8\ge0`,r`이차부등식이므로 $k\ne0$
+항상 $0$ 이상 → $k>0$, $D\le0$`,r`$$D=9k^2-32k\le0$$
+$$k(9k-32)\le0$$
+$$0\le k\le\dfrac{32}9$$
+$k>0$ 과 겹치면`,r`0<k\le\dfrac{32}9`,UP0,r`이차부등식이라고 했으니 $k=0$ 은 빼요.`);
+al(681,"kx^2-kx-4<0",r`이차부등식이므로 $k\ne0$
+항상 음수 → 위로 볼록 $(k<0)$, $D<0$`,r`$$D=k^2+16k<0$$
+$$k(k+16)<0$$`,"-16<k<0",r`항상 음수 ⇔ $x^2$ 계수 $<0$, $D<0$`,r`$x^2$ 의 계수 부호를 빠뜨리지 마세요.`);
+al(682,r`x^2-4x+k+2\ge0`,r`접하거나 안 만나면 돼요. $D\le0$`,r`$$\dfrac D4=4-(k+2)\le0$$`,r`k\ge2`,UP0);
+al(683,r`x^2-kx+3k\ge0`,r`접하거나 안 만나면 돼요. $D\le0$`,r`$$D=k^2-12k\le0$$
+$$k(k-12)\le0$$`,r`0\le k\le12`,UP0);
+// 684~689 연립이차부등식
+E(684,r`각각 풀어 수직선에서 겹치는 부분을 찾아요.`,r`(1) $x^2-x-2\le0$
+(2) $x^2+4x-5<0$
+(3) 수직선에 나타내기
+(4) 연립부등식의 해`,r`① 각각 인수분해 ② 수직선 ③ 공통부분`,
+r`(1) 
+$$(x-2)(x+1)\le0$$
+$$-1\le x\le2$$
+(2) 
+$$(x+5)(x-1)<0$$
+$$-5<x<1$$
+(3) 두 해를 함께 그리면
+${NL("[-1~2];(-5~1)")}
+(4) 겹치는 부분
+$$\therefore\ -1\le x<1$$`,r`연립부등식의 해 = 공통부분`,r`(1) $-1\le x\le2$
+(2) $-5<x<1$
+(4) $-1\le x<1$`,r`$x=1$ 은 (2)에서 빠져요.`);
+const s2=(n,p1,p2,w1,w2,line,fin,c,a)=>E(n,r`각각 풀고 겹치는 부분을 찾아요.`,r`$${p1}$
+$${p2}$
+구하는 것: 해`,r`① 첫째 ② 둘째 ③ 공통부분`,
+r`① 
+${w1}
+② 
+${w2}
+③ 수직선에서 겹치는 부분
+${NL(line)}
+$$\therefore\ ${fin}$$`,r`연립부등식의 해 = 공통부분`,a||"$"+fin+"$",c);
+s2(685,r`x+7\ge0`,r`(x-3)(x-5)\le0`,r`$$x\ge-7$$`,r`$$3\le x\le5$$`,"[-7~inf);[3~5]",r`3\le x\le5`);
+s2(686,"x^2+3x-4<0",r`x^2+5x\le0`,r`$$(x+4)(x-1)<0$$
+$$-4<x<1$$`,r`$$x(x+5)\le0$$
+$$-5\le x\le0$$`,"(-4~1);[-5~0]",r`-4<x\le0`);
+s2(687,r`x^2+6\le7x`,"x^2-5x<x-8",r`$$x^2-7x+6\le0$$
+$$1\le x\le6$$`,r`$$x^2-6x+8<0$$
+$$2<x<4$$`,"[1~6];(2~4)","2<x<4");
+s2(688,"2x^2-9x+10>0","3x^2-10x+3<0",r`$$(x-2)(2x-5)>0$$
+$$x<2\ \text{또는}\ x>\dfrac52$$`,r`$$(3x-1)(x-3)<0$$
+$$\dfrac13<x<3$$`,r`(-inf~2)U(2.5:\dfrac52~inf);(0.33:\dfrac13~3)`,r`\dfrac13<x<2\ \text{또는}\ \dfrac52<x<3`,"",r`$\dfrac13<x<2$ 또는 $\dfrac52<x<3$`);
+s2(689,r`-5\le x^2+5x-1`,r`x^2+5x-1\le5`,r`$$x^2+5x+4\ge0$$
+$$x\le-4\ \text{또는}\ x\ge-1$$`,r`$$x^2+5x-6\le0$$
+$$-6\le x\le1$$`,"(-inf~-4]U[-1~inf);[-6~1]",r`-6\le x\le-4\ \text{또는}\ -1\le x\le1`,"",r`$-6\le x\le-4$ 또는 $-1\le x\le1$`);
+// 690~697
+const sv=(n,p,h,d,s,k,a,c)=>E(n,h,p,d,s,k,a,c);
+const D1=r`① 인수분해 ② 해 ③ 비교`,H1=r`인수분해해서 사이인지 바깥인지 정해요.`,K0=r`$<0$ 은 사이, $>0$ 은 바깥`;
+sv(690,r`$x^2-4x-5<0$ 의 해 $a<x<b$
+구하는 것: $a+b$`,H1,D1,r`① $(x-5)(x+1)<0$
+② $-1<x<5$
+③ $a=-1,\ b=5$
+$$\therefore\ a+b=4$$`,K0,r`④ $4$`);
+sv(691,r`$-2x^2+5x+3\le0$ 의 해 $x\le a$ 또는 $x\ge b$
+구하는 것: $b-a$`,H1,D1,r`① 양변에 $-1$ 을 곱해요.
+$$2x^2-5x-3\ge0$$
+$$(2x+1)(x-3)\ge0$$
+② 
+$$x\le-\dfrac12\ \text{또는}\ x\ge3$$
+③ 
+$$\therefore\ b-a=3+\dfrac12=\dfrac72$$`,K0,r`$\dfrac72$`,r`$-1$ 을 곱하면 부등호 방향이 바뀌어요.`);
+sv(692,r`$x^2+2x-15>0$ 의 해 $x<\alpha$ 또는 $x>\beta$
+구하는 것: $\alpha-\beta$`,H1,D1,r`① $(x+5)(x-3)>0$
+② $x<-5$ 또는 $x>3$
+③ $\alpha=-5,\ \beta=3$
+$$\therefore\ \alpha-\beta=-8$$`,K0,r`① $-8$`);
+sv(693,r`$x^2-x-12\le0$
+구하는 것: 정수 $x$ 의 개수`,H1,r`① 인수분해 ② 해 ③ 정수 세기`,r`① $(x-4)(x+3)\le0$
+② $-3\le x\le4$
+③ 정수는 $-3$ 부터 $4$ 까지
+$$4-(-3)+1=8\text{개}$$`,r`정수 개수 = 끝 $-$ 처음 $+1$`,r`$8$`);
+sv(694,r`$x^2-6x+1<0$ 의 해 $\alpha<x<\beta$
+구하는 것: $\alpha-\beta$`,r`인수분해가 안 되면 근의 공식`,r`① 근의 공식 ② 해 ③ 계산`,r`① $x^2-6x+1=0$
+$$x=3\pm2\sqrt2$$
+② 사이이므로
+$$3-2\sqrt2<x<3+2\sqrt2$$
+③ 
+$$\therefore\ \alpha-\beta=-4\sqrt2$$`,r`작은 근이 $\alpha$`,r`① $-4\sqrt2$`,r`$\alpha<\beta$ 라서 결과는 음수예요.`);
+sv(695,r`$x^2-4x-21\le0$ 과 해가 같은 것`,H1,r`① 이차부등식 풀기 ② 절댓값 꼴로 바꾸기`,r`① $(x-7)(x+3)\le0$
+$$-3\le x\le7$$
+② 가운데는 $\dfrac{-3+7}2=2$
+끝까지 거리는 $5$
+$$|x-2|\le5$$`,r`$a\le x\le b$ → 가운데와 거리`,r`③ $|x-2|\le5$`);
+sv(696,r`$ax^2-4ax+6a\le0$
+ㄱ. $a>0$ 이면 해가 없다.
+ㄴ. $a=0$ 이면 해는 $1$개
+ㄷ. $a<0$ 이면 해는 모든 실수
+구하는 것: 옳은 것`,r`$a$ 로 묶어 보세요.`,r`① $a(\ )$ 꼴 ② 경우별 확인`,r`① $a(x^2-4x+6)\le0$
+$$x^2-4x+6=(x-2)^2+2>0$$
+② 
+ㄱ. $a>0$ 이면 좌변이 항상 양수
+해가 없어요. (참)
+ㄴ. $a=0$ 이면 $0\le0$
+모든 실수가 해 (거짓)
+ㄷ. $a<0$ 이면 좌변이 항상 음수
+모든 실수가 해 (참)
+$$\therefore\ \text{ㄱ, ㄷ}$$`,r`항상 양수인 식은 부호가 정해져 있다`,r`③ ㄱ, ㄷ`);
+sv(697,r`ㄱ. $x^2+2x+5\le0$
+ㄴ. $x^2-4x+4\le0$
+ㄷ. $-3x^2+3x-1<0$
+ㄹ. $-2x^2+x-2>0$
+구하는 것: 해가 없는 것`,r`완전제곱식이나 판별식을 써요.`,r`① 하나씩 확인`,r`ㄱ. $(x+1)^2+4\le0$
+해 없음
+ㄴ. $(x-2)^2\le0$
+$x=2$
+ㄷ. $3x^2-3x+1>0$
+$D<0$ 이라 모든 실수
+ㄹ. $2x^2-x+2<0$
+$D<0$ 이라 해 없음
+$$\therefore\ \text{ㄱ, ㄹ}$$`,r`$D<0$ 이면 항상 양수 또는 항상 음수`,r`ㄱ, ㄹ`);
+// 698~706 그래프와 부등식
+const H9=r`'아래쪽'이면 $<$, '위쪽'이면 $>$`;
+E(698,H9,r`$y=3x^2-4x-5$ 가 $y=x^2+x+7$ 보다 아래인 범위 $a<x<b$
+구하는 것: $a+b$`,r`① 부등식 세우기 ② 정리 ③ 해`,
+r`① $3x^2-4x-5<x^2+x+7$
+② 
+$$2x^2-5x-12<0$$
+$$(2x+3)(x-4)<0$$
+③ 
+$$-\dfrac32<x<4$$
+$$\therefore\ a+b=\dfrac52$$`,r`위·아래 → 두 식의 대소`,r`⑤ $\dfrac52$`);
+E(699,H9,r`$y=2x^2-5x-4$ 가 $y=x^2-2x+14$ 보다 아래인 범위
+구하는 것: $x$ 의 범위`,r`① 부등식 세우기 ② 정리 ③ 해`,
+r`① $2x^2-5x-4<x^2-2x+14$
+② 
+$$x^2-3x-18<0$$
+$$(x-6)(x+3)<0$$
+③ 
+$$-3<x<6$$`,r`위·아래 → 두 식의 대소`,r`$-3<x<6$`);
+E(700,H9,r`$y=x^2-2ax+4$ 가 직선 $y=-4x+a$ 보다 위인 범위가
+$x<-5$ 또는 $x>-1$
+구하는 것: $a$`,r`① 부등식 ② 해로 식 만들기 ③ 비교`,
+r`① $x^2-2ax+4>-4x+a$
+$$x^2+(4-2a)x+4-a>0$$
+② 해가 $x<-5$ 또는 $x>-1$ 이면
+$$(x+5)(x+1)>0$$
+$$x^2+6x+5>0$$
+③ 
+$$4-2a=6\ \Rightarrow\ a=-1$$
+상수항 $4-(-1)=5$ 도 맞아요.
+$$\therefore\ a=-1$$`,r`해를 알면 거꾸로 식을 만든다`,r`$-1$`);
+const G701={h:"x",v:"y",x:[-.6,5],c:[[x=>(x-1)*(x-8/3),.3,4],[x=>-(x-4)*(x-7/3),1.3,4.5]],pt:[[1,0,"1"],[4,0,"4"],[2,-2/3,"2"],[3,2/3,"3"]]};
+E(701,r`$f(x)>g(x)$ 는 $f$ 가 위에 있는 곳`,r`$y=f(x)$ 는 아래로 볼록, $y=g(x)$ 는 위로 볼록
+두 그래프의 교점의 $x$ 좌표 $2,\ 3$
+구하는 것: $f(x)>g(x)$ 의 해`,r`① 교점 ② 위에 있는 그래프`,
+r`(파란색이 $g(x)$)
+@G
+① 교점의 $x$ 좌표는 $2,\ 3$
+② $f(x)$ 가 위에 있는 곳
+$$x<2\ \text{또는}\ x>3$$`,r`교점을 기준으로 위·아래가 바뀐다`,r`③ $x<2$ 또는 $x>3$`,r`$x$ 절편 $1,\ 4$ 가 아니라 **교점**을 봐요.`,G701);
+E(702,r`좌변을 둘로 나눠 비교해요.`,r`$y=px^2+qx+r$ 와 $y=mx+n$
+교점의 $x$ 좌표 $b,\ d$, 포물선의 $x$ 절편 $a,\ c$
+구하는 것: $px^2+(q-m)x+r-n<0$ 의 해`,r`① 이항해서 비교 꼴 ② 아래인 곳`,
+r`① 
+$$px^2+qx+r<mx+n$$
+(파란색이 직선)
+@G
+② 포물선이 직선 아래인 곳
+$$b<x<d$$`,r`$f-g<0$ ⇔ $f<g$`,r`$b<x<d$`,"",G7("a","b","c","d"));
+const G703={h:"x",v:"y",x:[-5.4,4.4],c:[[x=>x*(x+4.5),-5.2,1.3],[x=>-1.0417*(x+1.2)*(x-3.4),-2.6,4]],pt:[[-4.5,0,"a"],[-1.2,0,"b"],[1,5.5,"c"],[3.4,0,"d"]]};
+E(703,r`곱이 양수 → 둘 다 양수 또는 둘 다 음수`,r`$f$ 는 아래로 볼록, $x$ 절편 $a,\ 0$
+$g$ 는 위로 볼록, $x$ 절편 $b,\ d$
+구하는 것: $f(x)g(x)>0$ 의 해`,r`① 둘 다 양수 ② 둘 다 음수 ③ 합치기`,
+r`(파란색이 $g(x)$)
+@G
+① $f>0$ 이고 $g>0$
+$f>0$: $x<a$ 또는 $x>0$
+$g>0$: $b<x<d$
+겹치면 $0<x<d$
+② $f<0$ 이고 $g<0$
+$f<0$: $a<x<0$
+$g<0$: $x<b$ 또는 $x>d$
+겹치면 $a<x<b$
+③ 
+$$a<x<b\ \text{또는}\ 0<x<d$$`,r`부호는 $x$ 절편에서 바뀐다`,r`⑤ $a<x<b$ 또는 $0<x<d$`,r`$x=c$ 는 교점이라 부호와 상관없어요.`,G703);
+const G704={h:"x",v:"y",x:[-5.4,4.4],c:[[x=>-(x+4)*(x-2),-5,3],[x=>-3*x+2,-3.2,3.8]],pt:[[-4,0,"-4"],[2,0,"2"],[-2,8,"-2"],[3,-7,"3"]]};
+E(704,r`직선과 비교하는 꼴로 바꿔요.`,r`$y=ax^2+bx+c$ (위로 볼록, $x$ 절편 $-4,\ 2$)
+직선 $y=mx+n$ 과 교점의 $x$ 좌표 $-2,\ 3$
+구하는 것: $ax^2+(b-m)x+c-n\le0$ 의 해`,r`① 이항 ② 아래인 곳`,
+r`① 
+$$ax^2+bx+c\le mx+n$$
+(파란색이 직선)
+@G
+② 포물선이 직선 아래이거나 만나는 곳
+$$x\le-2\ \text{또는}\ x\ge3$$`,r`직선과 비교 → 교점`,r`③ $x\le-2$ 또는 $x\ge3$`,"",G704);
+const G705={h:"x",v:"y",x:[-3.6,8],c:[[x=>(x+2)*(x-3),-3,5],[x=>-.5*x*(x-7),-1.8,7.8]],pt:[[-2,0,"-2"],[3,0,"3"],[7,0,"7"],[-1,-4,"-1"],[4,6,"4"]]};
+E(705,r`$0<f(x)$ 와 $f(x)<g(x)$ 로 나눠요.`,r`$f$: 아래로 볼록, $x$ 절편 $-2,\ 3$
+$g$: 위로 볼록, $x$ 절편 $0,\ 7$
+교점의 $x$ 좌표 $-1,\ 4$
+$0<f(x)<g(x)$ 의 해 $\alpha<x<\beta$
+구하는 것: $\alpha+\beta$`,r`① $f>0$ ② $f<g$ ③ 공통부분`,
+r`(파란색이 $g(x)$)
+@G
+① $f(x)>0$
+$$x<-2\ \text{또는}\ x>3$$
+② $f(x)<g(x)$
+$$-1<x<4$$
+③ 
+${NL("(-inf~-2)U(3~inf);(-1~4)")}
+$$3<x<4$$
+$$\therefore\ \alpha+\beta=7$$`,r`세 덩어리 부등식은 둘로 나눈다`,r`$7$`,"",G705);
+const G706={h:"x",v:"y",x:[-4.2,3.4],c:[[x=>(x+1)*(x-2),-2.6,3],[x=>-(x+3)*(x-1),-3.6,1.8]],pt:[[-3,0,"-3"],[-1,0,"-1"],[1,0,"1"],[2,0,"2"]]};
+E(706,r`곱이 양수 → 부호가 같아야 해요.`,r`$f$: 아래로 볼록, $x$ 절편 $-1,\ 2$
+$g$: 위로 볼록, $x$ 절편 $-3,\ 1$
+구하는 것: $f(x)g(x)>0$ 의 해`,r`① 둘 다 양수 ② 둘 다 음수 ③ 합치기`,
+r`(파란색이 $g(x)$)
+@G
+① $f>0$: $x<-1$ 또는 $x>2$
+$g>0$: $-3<x<1$
+겹치면 $-3<x<-1$
+② $f<0$: $-1<x<2$
+$g<0$: $x<-3$ 또는 $x>1$
+겹치면 $1<x<2$
+③ 
+${NL("(-3~-1)U(1~2)")}
+$$-3<x<-1\ \text{또는}\ 1<x<2$$`,r`부호표를 만들면 편하다`,r`$-3<x<-1$ 또는 $1<x<2$`,"",G706);
+// 707~712 작성
+E(707,r`해가 $-2\le x\le0$ 이면 식의 꼴이 정해져요.`,r`$f(1)=6$
+$f(x)\le0$ 의 해 $-2\le x\le0$
+구하는 것: $f(3)$`,r`① $f(x)$ 꼴 ② $k$ 구하기 ③ 대입`,
+r`① 
+$$f(x)=kx(x+2)\quad(k>0)$$
+② $f(1)=3k=6$
+$$k=2$$
+③ 
+$$\therefore\ f(3)=2\times3\times5=30$$`,r`해의 양 끝이 인수가 된다`,r`$30$`);
+E(708,r`$a,\ b$ 부터 구해요.`,r`$x^2+ax+b<0$ 의 해 $1<x<3$
+구하는 것: $bx^2+ax+1>0$ 의 해`,r`① 식 만들기 ② $a,b$ ③ 새 부등식 풀기`,
+r`① $(x-1)(x-3)<0$
+$$x^2-4x+3<0$$
+② $a=-4,\ b=3$
+③ 
+$$3x^2-4x+1>0$$
+$$(3x-1)(x-1)>0$$
+$$x<\dfrac13\ \text{또는}\ x>1$$`,r`해 → 식 → 계수`,r`③ $x<\dfrac13$ 또는 $x>1$`);
+E(709,r`해가 '사이'이면 $a>0$`,r`$ax^2+bx-3<0$ 의 해 $-\dfrac13<x<\dfrac32$
+구하는 것: $a+b$`,r`① 식 만들기 ② 상수항 맞추기 ③ $a+b$`,
+r`① $a>0$ 이고
+$$a\left(x+\dfrac13\right)\left(x-\dfrac32\right)<0$$
+$$a\left(x^2-\dfrac76x-\dfrac12\right)<0$$
+② 상수항
+$$-\dfrac a2=-3\ \Rightarrow\ a=6$$
+$$b=-\dfrac76\times6=-7$$
+③ 
+$$\therefore\ a+b=-1$$`,r`상수항을 비교해 $a$ 를 정한다`,r`② $-1$`);
+E(710,r`$x=-1$ 은 방정식의 근이에요.`,r`$x^2+ax+2>0$ 의 해 $x<b$ 또는 $x>-1$ $(b<-1)$
+구하는 것: $ab$`,r`① $x=-1$ 대입 ② 다른 근 ③ $ab$`,
+r`① $1-a+2=0$
+$$a=3$$
+② 
+$$x^2+3x+2=(x+1)(x+2)$$
+$$b=-2$$
+③ 
+$$\therefore\ ab=-6$$`,r`해의 끝 = 방정식의 근`,r`① $-6$`);
+E(711,H9,r`$y=-x^2+ax-b$ 가 $y=-x+5$ 보다 위인 범위 $5<x<6$
+구하는 것: $b-a$`,r`① 부등식 ② 해로 식 만들기 ③ 비교`,
+r`① $-x^2+ax-b>-x+5$
+$$x^2-(a+1)x+b+5<0$$
+② $(x-5)(x-6)<0$
+$$x^2-11x+30<0$$
+③ 
+$$a+1=11\ \Rightarrow\ a=10$$
+$$b+5=30\ \Rightarrow\ b=25$$
+$$\therefore\ b-a=15$$`,r`$x^2$ 계수를 같게 만들고 비교`,r`③ $15$`);
+E(712,H9,r`$y=2x^2-3x-3$ 이 $y=x^2+mx+n$ 보다 아래인 범위 $-1<x<2$
+구하는 것: $m+n$`,r`① 부등식 ② 해로 식 만들기 ③ 비교`,
+r`① $2x^2-3x-3<x^2+mx+n$
+$$x^2-(m+3)x-n-3<0$$
+② $(x+1)(x-2)<0$
+$$x^2-x-2<0$$
+③ 
+$$m+3=1\ \Rightarrow\ m=-2$$
+$$n+3=2\ \Rightarrow\ n=-1$$
+$$\therefore\ m+n=-3$$`,r`$x^2$ 계수를 같게 만들고 비교`,r`① $-3$`);
+// 713~718 해의 판별
+const dc=(n,p,h,s,k,a,c)=>E(n,h,p,r`① 그래프 모양 ② 판별식 ③ 범위`,s,k,a,c);
+dc(713,r`$(a+2)x^2-6x+a+2\ge0$ 의 해가 **오직 한 개**
+구하는 것: $a$`,r`위로 볼록하면서 $x$ 축에 접해야 해요.`,r`① 해가 하나뿐이려면
+위로 볼록 $(a+2<0)$ 이고 접해야 해요.
+② 
+$$\dfrac D4=9-(a+2)^2=0$$
+$$a+2=\pm3$$
+③ $a+2<0$ 이므로 $a+2=-3$
+$$\therefore\ a=-5$$`,r`$\ge0$ 의 해가 하나 ⇔ 위로 볼록, $D=0$`,r`① $-5$`,r`$a=1$ 이면 아래로 볼록이라 해가 모든 실수예요.`);
+dc(714,r`$x^2-(k-8)x+k\le0$ 의 해가 **오직 한 개**
+구하는 것: $k$ 값의 합`,r`$x$ 축에 접해야 해요.`,r`① 아래로 볼록한 포물선이 접하면 해가 하나
+② 
+$$D=(k-8)^2-4k=0$$
+$$k^2-20k+64=0$$
+$$(k-4)(k-16)=0$$
+③ 
+$$\therefore\ 4+16=20$$`,r`$\le0$ 의 해가 하나 ⇔ $D=0$`,r`⑤ $20$`);
+dc(715,r`$ax^2+2x+a>0$ 이 해를 가짐 (이차부등식)
+구하는 것: $a$ 의 범위`,r`$a>0$ 과 $a<0$ 으로 나눠요.`,r`① 이차부등식이므로 $a\ne0$
+② (i) $a>0$ 일 때
+아래로 볼록이라 위로 올라가는 부분이 항상 있어요. 해 있음
+(ii) $a<0$ 일 때
+$x$ 축과 두 점에서 만나야 해요.
+$$\dfrac D4=1-a^2>0$$
+$$-1<a<0$$
+③ 
+$$\therefore\ a>0\ \text{또는}\ -1<a<0$$`,r`아래로 볼록이면 $>0$ 의 해는 항상 있다`,r`② $a>0$ 또는 $-1<a<0$`);
+dc(716,r`$2x^2+x-a<0$ 이 해를 가짐
+구하는 것: 정수 $a$ 의 최솟값`,r`$x$ 축 아래로 내려가야 해요.`,r`① 아래로 볼록이므로 두 점에서 만나야 해요.
+② 
+$$D=1+8a>0$$
+③ 
+$$a>-\dfrac18$$
+$$\therefore\ (\text{최솟값})=0$$`,r`아래로 볼록, $<0$ 의 해 존재 ⇔ $D>0$`,r`③ $0$`);
+dc(717,r`$x^2-(m+4)x+m+7<0$ 의 해가 **없음**
+구하는 것: $m$ 의 최댓값과 최솟값의 합`,r`$x$ 축 아래로 내려가면 안 돼요.`,r`① 모든 $x$ 에서 $\ge0$ 이어야 해요.
+② 
+$$D=(m+4)^2-4(m+7)\le0$$
+$$m^2+4m-12\le0$$
+$$(m+6)(m-2)\le0$$
+③ $-6\le m\le2$
+$$\therefore\ 2+(-6)=-4$$`,r`$<0$ 의 해 없음 ⇔ 항상 $\ge0$`,r`① $-4$`);
+dc(718,r`$(k-3)x^2-2(k-3)x-2>0$ 의 해가 없음
+구하는 것: $k$ 의 범위`,r`$k=3$ 일 때를 따로 확인해요.`,r`① '부등식'이라 했으니 $k=3$ 도 확인
+$k=3$: $-2>0$ 은 거짓 → 해 없음 (성립)
+② $k\ne3$ 이면 항상 $\le0$ 이어야 해요.
+$k<3$ 이고
+$$\dfrac D4=(k-3)^2+2(k-3)\le0$$
+$$(k-3)(k-1)\le0$$
+$$1\le k<3$$
+③ $k=3$ 을 합치면
+$$\therefore\ 1\le k\le3$$`,r`$x^2$ 계수가 $0$ 일 때를 먼저 확인`,r`④ $1\le k\le3$`,r`$k=3$ 을 빠뜨리기 쉬워요.`);
+// 719~724 항상 성립
+const aw=(n,p,s,k,a,c)=>E(n,r`$x^2$ 의 계수 부호와 $D$ 를 함께 봐요.`,p,r`① 그래프 조건 ② 판별식 ③ 범위`,s,k,a,c);
+aw(719,r`$kx^2+4kx+8>0$ 이 항상 성립 (이차부등식)
+$\alpha<k<\beta$
+구하는 것: $\alpha+\beta$`,r`① $k>0$, $D<0$
+② 
+$$\dfrac D4=4k^2-8k<0$$
+$$4k(k-2)<0$$
+③ $0<k<2$
+$$\therefore\ \alpha+\beta=2$$`,UP,r`② $2$`);
+aw(720,r`$x^2+3ax+9\ge0$ 의 해가 모든 실수
+구하는 것: $a$ 의 범위`,r`① 접하거나 안 만나야 해요. $D\le0$
+② 
+$$D=9a^2-36\le0$$
+$$(a-2)(a+2)\le0$$
+③ 
+$$\therefore\ -2\le a\le2$$`,UP0,r`$-2\le a\le2$`);
+aw(721,r`이차부등식 $(k-1)x^2+2(k-1)x-1\le0$ 이 항상 성립
+구하는 것: 정수 $k$ 의 개수`,r`① 이차부등식이므로 $k\ne1$
+항상 $\le0$ → $k<1$, $D\le0$
+② 
+$$\dfrac D4=(k-1)^2+(k-1)\le0$$
+$$(k-1)k\le0$$
+$$0\le k\le1$$
+③ $k<1$ 과 겹치면 $0\le k<1$
+정수는 $k=0$
+$$\therefore\ 1\text{개}$$`,r`항상 $\le0$ ⇔ 위로 볼록, $D\le0$`,r`① $1$`,r`$k=1$ 은 이차부등식이 아니에요.`);
+aw(722,r`$x^2+4ax+3a(a-1)\ge0$ 의 해가 모든 실수
+구하는 것: $a$ 의 범위`,r`① $D\le0$
+② 
+$$\dfrac D4=4a^2-3a(a-1)\le0$$
+$$a^2+3a\le0$$
+③ 
+$$\therefore\ -3\le a\le0$$`,UP0,r`② $-3\le a\le0$`);
+aw(723,r`이차부등식 $ax^2+4ax+2a-5<0$ 이 항상 성립
+$\alpha<a<\beta$
+구하는 것: $\alpha+\beta$`,r`① $a<0$, $D<0$
+② 
+$$\dfrac D4=4a^2-a(2a-5)<0$$
+$$a(2a+5)<0$$
+③ $-\dfrac52<a<0$
+$$\therefore\ \alpha+\beta=-\dfrac52$$`,r`항상 음수 ⇔ 위로 볼록, $D<0$`,r`$-\dfrac52$`);
+aw(724,r`모든 실수 $x$ 에서 $\sqrt{x^2+kx+k+3}$ 이 실수
+구하는 것: $k$ 의 범위`,r`① 근호 안이 항상 $0$ 이상
+$$x^2+kx+k+3\ge0$$
+② 
+$$D=k^2-4(k+3)\le0$$
+$$(k-6)(k+2)\le0$$
+③ 
+$$\therefore\ -2\le k\le6$$`,r`근호 안 $\ge0$`,r`$-2\le k\le6$`);
+// 725~728 그래프의 위치
+const pos=(n,p,h,s,k,a)=>E(n,h,p,r`① 식 세우기 ② 판별식 ③ 범위`,s,k,a);
+pos(725,r`$y=-2x^2-4x+1$ 이 $y=ax+3$ 보다 **항상 아래**
+구하는 것: $a$ 의 범위`,H9,r`① $-2x^2-4x+1<ax+3$
+$$2x^2+(a+4)x+2>0$$
+② 항상 양수 → $D<0$
+$$(a+4)^2-16<0$$
+③ 
+$$-4<a+4<4$$
+$$\therefore\ -8<a<0$$`,r`항상 위·아래 → 항상 성립하는 부등식`,r`$-8<a<0$`);
+pos(726,r`$y=x^2-3x+1$ 이 $y=mx-3$ 보다 **항상 위**
+구하는 것: 정수 $m$ 의 최댓값과 최솟값의 합`,H9,r`① $x^2-3x+1>mx-3$
+$$x^2-(m+3)x+4>0$$
+② 
+$$D=(m+3)^2-16<0$$
+③ $-4<m+3<4$
+$$-7<m<1$$
+정수는 $-6$ 부터 $0$
+$$\therefore\ 0+(-6)=-6$$`,r`항상 위 ⇔ $D<0$`,r`① $-6$`);
+pos(727,r`$y=x^2-mx$ 가 직선 $y=-3$ 과 안 만남
+구하는 것: 정수 $m$ 의 개수`,r`연립해서 $D<0$`,r`① $x^2-mx=-3$
+$$x^2-mx+3=0$$
+② 안 만남 → $D<0$
+$$m^2-12<0$$
+③ $-2\sqrt3<m<2\sqrt3$
+$2\sqrt3=3.4\cdots$
+정수는 $-3$ 부터 $3$ 까지
+$$\therefore\ 7\text{개}$$`,r`안 만남 ⇔ $D<0$`,r`$7$`);
+pos(728,r`$y=x^2+(2-m)x+1$ 이 $x$ 축과 안 만남
+구하는 것: $m$ 의 범위`,r`$D<0$`,r`① $x^2+(2-m)x+1=0$
+② 
+$$D=(2-m)^2-4<0$$
+③ $-2<2-m<2$
+$$\therefore\ 0<m<4$$`,r`안 만남 ⇔ $D<0$`,r`$0<m<4$`);
+// 729~732 제한된 범위
+const gr=(f,lo,hi,pts,xl)=>({h:"x",v:"y",x:[Math.min(lo-1,-1),hi+1],c:[[f,lo,hi]],dash:f,pt:pts,xl:xl||[]});
+const RK=r`제한된 범위 → 최솟값(최댓값)만 확인`;
+E(729,r`범위 안의 **최솟값**이 양수면 돼요.`,r`$-1\le x\le3$ 에서 $x^2-4x+2a^2-a+1>0$ 이 항상 성립
+구하는 것: $a$ 의 범위`,r`① $f(x)$ 의 축 ② 범위 안 최솟값 ③ 부등식`,
+r`① 
+$$f(x)=(x-2)^2+2a^2-a-3$$
+축 $x=2$ 는 범위 안
+@G
+② 최솟값은 $f(2)=2a^2-a-3$
+③ 
+$$2a^2-a-3>0$$
+$$(2a-3)(a+1)>0$$
+$$\therefore\ a<-1\ \text{또는}\ a>\dfrac32$$`,RK,r`$a<-1$ 또는 $a>\dfrac32$`,"",gr(x=>(x-2)*(x-2)+1,-1,3,[[2,1,r`f(2)`]],[[-1,"-1",1],[3,"3",1]]));
+E(730,r`한쪽으로 모은 뒤 최솟값을 봐요.`,r`$-4\le x\le-2$ 에서 $x^2+3x-1>x-4a^2$ 이 항상 성립
+구하는 것: 자연수 $a$ 의 최솟값`,r`① 정리 ② 최솟값 ③ $a$`,
+r`① 
+$$f(x)=x^2+2x-1+4a^2>0$$
+$$f(x)=(x+1)^2+4a^2-2$$
+② 축 $x=-1$ 은 범위 밖 (오른쪽)
+@G
+최솟값은 $f(-2)=4a^2-1$
+③ 
+$$4a^2-1>0$$
+$$\therefore\ (\text{최솟값})=1$$`,RK,r`① $1$`,"",{h:"x",v:"y",x:[-5,2],c:[[x=>(x+1)*(x+1)+2,-4,-2]],dash:x=>(x+1)*(x+1)+2,pt:[[-2,3,r`f(-2)`]],xl:[[-4,"-4",1],[-2,"-2",1]]});
+E(731,r`$<0$ 은 **최댓값**이 음수면 돼요.`,r`$0\le x\le2$ 에서 $2x^2-4x+a^2-3a+2<0$ 이 항상 성립
+구하는 것: $a$ 의 범위`,r`① 축 ② 최댓값 ③ 부등식`,
+r`① 
+$$f(x)=2(x-1)^2+a^2-3a$$
+축 $x=1$ 은 범위의 가운데
+@G
+② 최댓값은 양 끝
+$$f(0)=f(2)=a^2-3a+2$$
+③ 
+$$a^2-3a+2<0$$
+$$\therefore\ 1<a<2$$`,RK,r`$1<a<2$`,"",gr(x=>2*(x-1)*(x-1)-3,0,2,[[2,-1,r`f(2)`]]));
+E(732,r`범위 안의 최솟값이 $0$ 이상이면 돼요.`,r`$2\le x\le5$ 에서 $-x^2+2x+2k\ge0$ 이 항상 성립
+구하는 것: 정수 $k$ 의 최솟값`,r`① 축 ② 최솟값 ③ $k$`,
+r`① 
+$$f(x)=-(x-1)^2+2k+1$$
+축 $x=1$ 은 범위 왼쪽
+@G
+② 오른쪽으로 갈수록 내려가므로 최솟값은
+$$f(5)=2k-15$$
+③ 
+$$2k-15\ge0$$
+$$k\ge\dfrac{15}2$$
+$$\therefore\ (\text{최솟값})=8$$`,RK,r`$8$`,"",gr(x=>-(x-1)*(x-1)+17,2,5,[[5,1,r`f(5)`]],[[2,"2",1]]));
+// 733~736 절댓값 이차부등식
+E(733,r`$x\ge0$ 과 $x<0$ 으로 나눠요.`,r`$x^2-|x|-2<0$ 의 해 $\alpha<x<\beta$
+구하는 것: $\dfrac\beta\alpha$`,r`① $x\ge0$ ② $x<0$ ③ 합치기`,
+r`① $x\ge0$ 일 때
+$$x^2-x-2<0$$
+$$(x-2)(x+1)<0$$
+$$0\le x<2$$
+② $x<0$ 일 때
+$$x^2+x-2<0$$
+$$(x+2)(x-1)<0$$
+$$-2<x<0$$
+③ 
+${NL("(-2~2)|0")}
+$$-2<x<2$$
+$$\therefore\ \dfrac\beta\alpha=-1$$`,r`절댓값 안의 부호로 나눈다`,r`$-1$`);
+E(734,r`$x=5$ 를 기준으로 나눠요.`,r`$x^2-5x\le|x-5|$
+구하는 것: 정수 $x$ 의 개수`,r`① $x\ge5$ ② $x<5$ ③ 합치기`,
+r`① $x\ge5$ 일 때
+$$x^2-5x\le x-5$$
+$$(x-1)(x-5)\le0$$
+$x\ge5$ 와 겹치면 $x=5$
+② $x<5$ 일 때
+$$x^2-5x\le5-x$$
+$$(x-5)(x+1)\le0$$
+$$-1\le x<5$$
+③ 
+$$-1\le x\le5$$
+$$\therefore\ 7\text{개}$$`,r`경우를 나누면 범위와 겹치는 부분만`,r`④ $7$`);
+E(735,R2,r`$|x^2-1|>3$
+구하는 것: 해`,r`① 절댓값 풀기 ② 각각 풀기`,
+r`① $x^2-1>3$ 또는 $x^2-1<-3$
+② $x^2>4$
+$$x<-2\ \text{또는}\ x>2$$
+$x^2<-2$ 는 해가 없어요.
+${NL("(-inf~-2)U(2~inf)")}
+$$\therefore\ x<-2\ \text{또는}\ x>2$$`,R2,r`$x<-2$ 또는 $x>2$`);
+E(736,R1,r`$|x^2+2x-4|<4$
+구하는 것: 해`,r`① 절댓값 풀기 ② 두 부등식 ③ 공통부분`,
+r`(교재 오류 정정: 이차부등식 단원이라 $x^2$ 으로 보고 풀어요.)
+① $-4<x^2+2x-4<4$
+② $-4<x^2+2x-4$ 에서
+$$x(x+2)>0$$
+$$x<-2\ \text{또는}\ x>0$$
+$x^2+2x-4<4$ 에서
+$$(x+4)(x-2)<0$$
+$$-4<x<2$$
+③ 
+${NL("(-inf~-2)U(0~inf);(-4~2)")}
+$$\therefore\ -4<x<-2\ \text{또는}\ 0<x<2$$`,R1,r`$-4<x<-2$ 또는 $0<x<2$`,r`교재에 적힌 $|x+2x-4|<4$ 그대로라면 $0<x<\dfrac83$ 이에요.`);
+// 737~742
+const s3=(n,p,h,w1,w2,line,fin,a,c,k)=>E(n,h||r`각각 풀고 겹치는 부분을 찾아요.`,p,r`① 첫째 ② 둘째 ③ 공통부분`,
+r`① 
+${w1}
+② 
+${w2}
+③ 
+${NL(line)}
+$$${fin}$$`,k||r`연립부등식의 해 = 공통부분`,a,c);
+s3(737,r`$x^2-2x-8\ge0$
+$2x^2-13x+6<0$
+해 $a\le x<b$
+구하는 것: $a+b$`,"",r`$$(x-4)(x+2)\ge0$$
+$$x\le-2\ \text{또는}\ x\ge4$$`,r`$$(2x-1)(x-6)<0$$
+$$\dfrac12<x<6$$`,r`(-inf~-2]U[4~inf);(0.5:\dfrac12~6)`,r`4\le x<6,\quad a+b=10`,r`⑤ $10$`);
+s3(738,r`$x^2+3x-10<0$
+$2x^2+5x-3\ge0$
+구하는 것: 해`,"",r`$$(x+5)(x-2)<0$$
+$$-5<x<2$$`,r`$$(2x-1)(x+3)\ge0$$
+$$x\le-3\ \text{또는}\ x\ge\dfrac12$$`,r`(-5~2);(-inf~-3]U[0.5:\dfrac12~inf)`,r`-5<x\le-3\ \text{또는}\ \dfrac12\le x<2`,r`$-5<x\le-3$ 또는 $\dfrac12\le x<2$`);
+s3(739,r`$x^2-x-12<0$
+$|x-2|\ge1$
+구하는 것: 해`,"",r`$$(x-4)(x+3)<0$$
+$$-3<x<4$$`,r`$x-2\le-1$ 또는 $x-2\ge1$
+$$x\le1\ \text{또는}\ x\ge3$$`,"(-3~4);(-inf~1]U[3~inf)",r`-3<x\le1\ \text{또는}\ 3\le x<4`,r`$-3<x\le1$ 또는 $3\le x<4$`);
+s3(740,r`$x^2+3x-10>0$
+$x^2-x-12\le0$
+해 $a<x\le b$
+구하는 것: $ab$`,"",r`$$(x+5)(x-2)>0$$
+$$x<-5\ \text{또는}\ x>2$$`,r`$$(x-4)(x+3)\le0$$
+$$-3\le x\le4$$`,"(-inf~-5)U(2~inf);[-3~4]",r`2<x\le4,\quad ab=8`,r`$8$`);
+s3(741,r`$2x^2-5x+1\le x^2+3x+10<3x^2-11x+30$
+구하는 것: 자연수 $x$ 의 합`,r`$A\le B<C$ 는 둘로 나눠요.`,r`$2x^2-5x+1\le x^2+3x+10$
+$$x^2-8x-9\le0$$
+$$-1\le x\le9$$`,r`$x^2+3x+10<3x^2-11x+30$
+$$x^2-7x+10>0$$
+$$x<2\ \text{또는}\ x>5$$`,"[-1~9];(-inf~2)U(5~inf)",r`-1\le x<2\ \text{또는}\ 5<x\le9`,r`$31$`,r`자연수는 $1,6,7,8,9$ 라서 합은 $31$ 이에요.`);
+s3(742,r`$|2x+3|>4$
+$2x^2-5x-3<0$
+구하는 것: 정수 $x$ 의 개수`,"",r`$2x+3<-4$ 또는 $2x+3>4$
+$$x<-\dfrac72\ \text{또는}\ x>\dfrac12$$`,r`$$(2x+1)(x-3)<0$$
+$$-\dfrac12<x<3$$`,r`(-inf~-3.5:-\dfrac72)U(0.5:\dfrac12~inf);(-0.5:-\dfrac12~3)`,r`\dfrac12<x<3`,r`② $2$`,r`정수는 $1,\ 2$ 로 $2$개예요.`);
+// 743~748 근의 판별
+const rt=(n,p,h,d,s,k,a,c)=>E(n,h,p,d,s,k,a,c);
+const HR=r`실근이면 $D\ge0$, 허근이면 $D<0$`,D2=r`① 판별식 ② 부등식 풀기 ③ 조건 확인`;
+rt(743,r`$x^2+2kx+3k=0$ 이 서로 다른 두 실근
+구하는 것: $k$ 값이 **아닌** 것`,HR,D2,r`① 
+$$\dfrac D4=k^2-3k>0$$
+② 
+$$k(k-3)>0$$
+$$k<0\ \text{또는}\ k>3$$
+③ 보기에서 범위 밖인 것은 $2$
+$$\therefore\ ③$$`,r`서로 다른 두 실근 ⇔ $D>0$`,r`③ $2$`);
+rt(744,r`$x^2-4kx+k^2+1=0$ 이 허근
+$\alpha<k<\beta$
+구하는 것: $\alpha\beta$`,HR,D2,r`① 
+$$\dfrac D4=4k^2-(k^2+1)<0$$
+② 
+$$3k^2-1<0$$
+$$-\dfrac1{\sqrt3}<k<\dfrac1{\sqrt3}$$
+③ 
+$$\therefore\ \alpha\beta=-\dfrac13$$`,r`허근 ⇔ $D<0$`,r`② $-\dfrac13$`);
+rt(745,r`$x^2-2kx+9=0$ 은 허근
+$x^2+2kx+k+2=0$ 은 실근
+구하는 것: 정수 $k$ 의 개수`,HR,r`① 첫째 $D<0$ ② 둘째 $D\ge0$ ③ 공통부분`,r`① 
+$$\dfrac D4=k^2-9<0$$
+$$-3<k<3$$
+② 
+$$\dfrac D4=k^2-k-2\ge0$$
+$$k\le-1\ \text{또는}\ k\ge2$$
+③ 
+${NL("(-3~3);(-inf~-1]U[2~inf)")}
+정수는 $-2,\ -1,\ 2$
+$$\therefore\ 3\text{개}$$`,r`두 조건의 공통부분`,r`③ $3$`);
+rt(746,r`$4x^2-2(a-1)x-a^2+2=0$ 이 허근
+구하는 것: 정수 $a$ 의 합`,HR,D2,r`① 
+$$\dfrac D4=(a-1)^2-4(-a^2+2)<0$$
+② 
+$$5a^2-2a-7<0$$
+$$(5a-7)(a+1)<0$$
+$$-1<a<\dfrac75$$
+③ 정수는 $0,\ 1$
+$$\therefore\ 1$$`,r`허근 ⇔ $D<0$`,r`④ $1$`);
+rt(747,r`$x^2-2(k+1)x+k+7=0$ 은 서로 다른 두 실근
+$x^2+kx-k^2+5k=0$ 은 허근
+구하는 것: 정수 $k$ 의 개수`,HR,r`① 첫째 $D>0$ ② 둘째 $D<0$ ③ 공통부분`,r`① 
+$$\dfrac D4=(k+1)^2-(k+7)>0$$
+$$(k+3)(k-2)>0$$
+$$k<-3\ \text{또는}\ k>2$$
+② 
+$$D=k^2-4(-k^2+5k)<0$$
+$$5k(k-4)<0$$
+$$0<k<4$$
+③ 
+${NL("(-inf~-3)U(2~inf);(0~4)")}
+$2<k<4$ 이므로 정수는 $3$
+$$\therefore\ 1\text{개}$$`,r`두 조건의 공통부분`,r`① $1$`);
+rt(748,r`$kx^2-4kx-(k-1)=0$ 이 실근 (이차방정식)
+구하는 것: $k$ 의 범위`,r`이차방정식이므로 $k\ne0$`,r`① $k\ne0$ ② $D\ge0$ ③ 합치기`,r`① 이차방정식이므로 $k\ne0$
+② 
+$$\dfrac D4=4k^2+k(k-1)\ge0$$
+$$k(5k-1)\ge0$$
+$$k\le0\ \text{또는}\ k\ge\dfrac15$$
+③ $k=0$ 을 빼면
+$$\therefore\ k<0\ \text{또는}\ k\ge\dfrac15$$`,r`이차방정식 → $x^2$ 의 계수 $\ne0$`,r`$k<0$ 또는 $k\ge\dfrac15$`,r`$k=0$ 은 꼭 빼요.`);
+
+for(const n in Q){const q=Q[n];
+for(const f of ['s','k','a'])q[f]=q[f].replace(/\$(x=[^$,]*),\\ (y=[^$,]*)\$/g,(m,a,b)=>"$"+a+"$ 이고 $"+b+"$");
+if(n!=574)q.s=q.s.replace(/^([①②③④]) *$/gm,(m,c)=>{const g=q.d.match(new RegExp(c+"\\s*([^①②③④]+)"));return g?c+" "+g[1].trim():c});
+q.s=q.s.replace(/^([①②③④]) +(?=\$\$)/gm,(m,c)=>{const g=q.d.match(new RegExp(c+"\\s*([^①②③④]+)"));return (g?c+" "+g[1].trim():c)+"\n"});}
+const FORM="https://docs.google.com/forms/d/e/1FAIpQLSe_-ZDQCsJPoygNVbzCdIXwV59EbY57s-dg1EzUOxn-xlVN3g/formResponse";
+const CODES={"5c84e6614d5f1cbda88a1c94edcf70744ae2d23208424f37587e0ea7ef9c16df":"목토K","ccbc0e6939c3f7ceadecf96df91e7cf0012f16bddc70c275f2ac9450dc2be092":"목토K","67014e721b5a8b757bc30db48d6312a1684f84bd7f4bc83bd70c4535b6c85831":"목토K","dd293cddc54bf4d87953d3567d662acd7efb3e9cf4983fdd4b151441aface2bb":"목토K","f8fd6cd14fd72a6ee4abe69d4378afbe081296ddadae8b9a379e41ec8a4bd4da":"목토K","63fc9a82e1a5909252cc99599e28750542240e640652fd78bbd68e51a06de61b":"목토K","00919f1e093075e92520fb5b4f6fba7f14c93d4099bed292e7890c67981c7741":"목토K","b31f8bf26ff65adea35face15931fcd84c826aa1ac3b2cd6cbb8b05dd0d21245":"목토K","629f4e65c0512be7df911974a9c93bff93bba2cba3ab5c5ebb81d480950040c4":"목토K","6e7bdfcea5861d367a52a0fb9384b313f07f7f6caeea1d5a9dd9cb7020f2954e":"선생님"};
+let T0=0,me=null,quiet=false;
+function log(a,q){if(!me||quiet)return;const p=new URLSearchParams({"entry.994953491":me.c,"entry.783102880":me.n,"entry.316395085":a,"entry.314694437":String(q),"entry.369751908":me.p});
+try{fetch(FORM,{method:"POST",mode:"no-cors",body:p}).catch(()=>post2(p))}catch(e){post2(p)}}
+function post2(p){const f=document.createElement("form");f.method="POST";f.action=FORM;f.target="hf";p.forEach((v,k)=>{const i=document.createElement("input");i.type="hidden";i.name=k;i.value=v;f.append(i)});document.body.append(f);f.submit();f.remove()}
+function fb(n){const d=document.createElement("div");d.className="s";d.style.setProperty("--k","#7a6bd0");d.innerHTML="<b>🙋‍♀️ 어땠어요?</b><div class='fb'><button data-v='이해'>😊 이해했어요</button><button data-v='어려움'>🤔 아직 어려워요</button></div>";d.querySelectorAll("button").forEach(b=>b.onclick=()=>{log(b.dataset.v,n);d.innerHTML="<b>🙋‍♀️ 어땠어요?</b><br>"+(b.dataset.v=="이해"?"좋아요! 😊":"괜찮아요, 수업 때 같이 봐요! 🤔")+" 기록했어요."});$("out").append(d)}
+function gate(){const g=$("gate");$("app").hidden=true;g.hidden=false;
+g.innerHTML='<h2>누구예요? 👋</h2><p>선생님께 받은 접속코드 6자리를 입력해 주세요.<br>사용 기록 확인용이고 선생님만 봐요.</p><input id="gp" maxlength="6" placeholder="접속코드" autocomplete="off" autocapitalize="characters"><p id="ge" hidden>코드가 맞지 않아요. 다시 확인해 주세요.</p><button id="go" disabled>시작하기</button>';
+$("gp").oninput=e=>{e.target.value=e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,"");$("go").disabled=e.target.value.length!=6;$("ge").hidden=true};
+$("gp").onkeydown=e=>{if(e.key=="Enter")$("go").click()};
+$("go").onclick=async()=>{const k=$("gp").value,b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(k)),c=CODES[[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")];if(!c){$("ge").hidden=false;return}me={c,n:c=="선생님"?"김이슬":k,p:""};try{localStorage.setItem("iseul_code_k",JSON.stringify(me))}catch(e){}start()}}
+function start(){$("gate").hidden=true;$("app").hidden=false;const w=$("who");w.textContent="";const s=document.createElement("span");s.textContent="👤 "+me.c+" "+me.n+" · ";const a=document.createElement("a");a.textContent="바꾸기";a.onclick=()=>{me=null;try{localStorage.removeItem("iseul_code_k")}catch(e){}gate()};w.append(s,a);log("접속","-")}
+function graph(g){
+let ys=[0],xs=g.x;const f=g.c.map(c=>{const p=[];for(let i=0;i<=60;i++){const x=c[1]+(c[2]-c[1])*i/60;p.push([x,c[0](x)]);ys.push(c[0](x))}return p});
+if(g.dash)for(let i=0;i<=80;i++)ys.push(g.dash(xs[0]+(xs[1]-xs[0])*i/80));let lo=Math.min(...ys),hi=Math.max(...ys),m=(hi-lo)*.26;lo-=m;hi+=m;
+const X=x=>20+(x-xs[0])/(xs[1]-xs[0])*320,Y=y=>230-(y-lo)/(hi-lo)*220;
+const path=(p,st)=>`<path d="M${p.map(q=>X(q[0])+" "+Y(q[1])).join("L")}" fill="none" ${st}/>`;
+let L="",o=`<svg viewBox="0 0 360 250" role="img" aria-label="그래프"><path d="M358 ${Y(0)}l-11 -5v10zM${X(0)} 1l-5 11h10z" fill="var(--sub)"/><path d="M10 ${Y(0)}H350M${X(0)} 6V240" stroke="var(--sub)" fill="none"/>`;
+const ax=(x,y,t)=>L+=`<span class="ax" style="left:${x/3.6}%;top:${y/2.5}%">${katex.renderToString(t)}</span>`;ax(352,Y(0)-11,g.h);ax(X(0)+13,9,g.v);ax(X(0)+(g.or?10:-9),Y(0)+10,"\\mathrm{O}");if(g.dash){const p=[];for(let i=0;i<=80;i++){const x=xs[0]+(xs[1]-xs[0])*i/80,y=g.dash(x);p.push([x,y])}o+=path(p,'stroke="var(--sub)" stroke-dasharray="3 4"')}
+f.forEach((p,i)=>o+=path(p,`stroke="${["var(--main)","#2f6fd6","#a23fb5","#d0342c"][(g.col?g.col[i]:i)%4]}" stroke-width="3"`));if(g.k){o+=`<path d="M20 ${Y(g.k[0])}H340" stroke="#d9772b" stroke-width="2"/>`;ax(326,Y(g.k[0])-11,g.k[1])}
+for(const [x,t,y] of (g.xl||[])){const a=X(x),z=Y(0),up=y<0;o+=`<path d="M${a} ${z}V${Y(y)}" stroke="var(--sub)" stroke-dasharray="4 3"/><path d="M${a} ${z-4}v8" stroke="var(--ink)"/>`;L+=`<span class="lb" style="left:${a/3.6}%;top:${z/2.5}%;transform:translate(-50%,${up?"calc(-100% - 6px)":"6px"})">${katex.renderToString(t)}</span>`}
+g.pt.forEach(([x,y,t,open],i)=>{const a=X(x),b=Y(y),end=a>270?"end":a<90?"start":"middle";o+=`<path d="M${a} ${Y(0)}V${b}" stroke="var(--sub)" stroke-dasharray="4 3"/><circle cx="${a}" cy="${b}" r="4" stroke="var(--main)" stroke-width="2" fill="${open?"var(--card)":"var(--main)"}"/>`;if(t)L+=`<span class="lb" style="left:${a/3.6}%;top:${b/2.5}%;transform:translate(${x===0?"calc(-100% - 8px),-50%":(a>270?"-90%":a<90?"-10%":"-50%")+","+(y<=0?"8px":"calc(-100% - 6px)")})">${katex.renderToString(t,{throwOnError:false})}</span>`});
+return `<div class="gw">${o}</svg>${L}</div>`}
+function fig(g){const P=Object.values(g.pts),xs=P.map(p=>p[0]),ys=P.map(p=>p[1]),x0=Math.min(...xs),y1=Math.max(...ys),u=Math.min((325-(g.pad||35))/(Math.max(...xs)-x0),200/(y1-Math.min(...ys))),H=(y1-Math.min(...ys))*u+90;
+const M={};for(const k in g.pts)M[k]=[(g.pad||35)+(g.pts[k][0]-x0)*u,40+(y1-g.pts[k][1])*u];
+const cx=P.length&&Object.values(M).reduce((a,p)=>a+p[0],0)/P.length,cy=Object.values(M).reduce((a,p)=>a+p[1],0)/P.length;
+const un=(a,b)=>{const d=Math.hypot(b[0]-a[0],b[1]-a[1])||1;return[(b[0]-a[0])/d,(b[1]-a[1])/d]};
+let L="",o=`<svg viewBox="0 0 360 ${H}" role="img" aria-label="도형">`;
+if(g.fill)o+=`<polygon points="${[...g.fill].map(k=>M[k])}" fill="#e8a33d" opacity=".22"/>`;
+for(const [k,r] of (g.circ||[]))o+=`<circle cx="${M[k][0]}" cy="${M[k][1]}" r="${r*u}" fill="none" stroke="var(--ink)" stroke-width="1.8"/>`;
+for(const [k,r] of (g.arc||[]))o+=`<path d="M${M[k][0]-r*u} ${M[k][1]}A${r*u} ${r*u} 0 0 1 ${M[k][0]+r*u} ${M[k][1]}" fill="none" stroke="var(--ink)" stroke-width="1.8"/>`;
+for(const [a,b] of g.lines)o+=`<path d="M${M[a]}L${M[b]}" stroke="var(--ink)" stroke-width="1.8" fill="none"/>`;
+for(const [a,v,b] of (g.right||[])){const V=M[v],p=un(V,M[a]),q=un(V,M[b]);o+=`<path d="M${V[0]+p[0]*10} ${V[1]+p[1]*10}l${q[0]*10} ${q[1]*10}l${-p[0]*10} ${-p[1]*10}" fill="none" stroke="var(--ink)"/>`}
+for(const [a,b,t] of (g.len||[])){const A=M[a],B=M[b],d=un(A,B),m=[(A[0]+B[0])/2,(A[1]+B[1])/2];let n=[-d[1],d[0]];if(n[0]*(m[0]-cx)+n[1]*(m[1]-cy)<0||(a+b)=="CH")n=[-n[0],-n[1]];if((a+b)=="CH")n=[1,0];
+o+=`<path d="M${A}Q${m[0]+n[0]*32} ${m[1]+n[1]*32} ${B}" fill="none" stroke="var(--main)" stroke-dasharray="4 3"/>`;
+L+=`<span class="lb" style="left:${(m[0]+n[0]*25)/3.6}%;top:${(m[1]+n[1]*25)/H*100}%;transform:translate(-50%,-50%)">${katex.renderToString(t,{throwOnError:false})}</span>`}
+for(const k in M){if((g.hid||[]).includes(k))continue;const d=un([cx,cy],M[k]);o+=`<circle cx="${M[k][0]}" cy="${M[k][1]}" r="2.5"/><text x="${M[k][0]+d[0]*13}" y="${M[k][1]+d[1]*13+5}" text-anchor="middle">${k}</text>`}
+return `<div class="gw">${o}</svg>${L}</div>`}
+const $=id=>document.getElementById(id);
+/* 화면보다 긴 수식은 =, ⇒ 앞에서 줄바꿈 (그래도 길면 +,- 앞, 마지막엔 글자 축소) */
+function cut(x,re){const o=[];let dp=0,last=0;const tk=/\\[a-zA-Z]+|\\[\s\S]|[\s\S]/g;let m;while((m=tk.exec(x))){const t=m[0];
+if(["{","(","[","\\{","\\left","\\begin"].includes(t))dp++;else if(["}",")","]","\\}","\\right","\\end"].includes(t))dp--;
+else if(!dp&&re.test(t)&&x.slice(last,m.index).replace(/\\[ ,;!]|\\q?quad|\s/g,"")){o.push(x.slice(last,m.index));last=m.index}}o.push(x.slice(last));return o}
+const REL=/^(=|<|>|\\(Rightarrow|Leftrightarrow|le|ge|ne|neq|leq|geq|approx))$/,ADD=/^[+-]$/;
+function fit(d){const W=d.clientWidth-22;if(W<=0||!window.katex)return;
+d.querySelectorAll(".katex").forEach(k=>{if(k.closest(".lb,.ax,.fit"))return;const h=k.querySelector(".katex-html"),a=k.querySelector("annotation");if(!h||!a)return;
+const wide=e=>[...e.querySelectorAll(".base")].reduce((t,b)=>t+b.getBoundingClientRect().width,0);if(wide(h)<=W)return;
+const disp=!!k.closest(".katex-display"),box=document.createElement("span");box.className="fit"+(disp?" mid":"");const old=disp?k.closest(".katex-display"):k;old.after(box);
+const draw=(e,x)=>katex.render((disp?"\\displaystyle ":"")+(/^\s*([=<>+-]|\\(Rightarrow|Leftrightarrow|le|ge|ne))/.test(x)?"{}":"")+x,e,{throwOnError:false});
+const line=()=>{const e=document.createElement("span");e.className="ln";box.append(e);return e};
+const w=x=>{const e=line();draw(e,x);const v=wide(e);e.remove();return v};
+let parts=cut(a.textContent,REL).flatMap((p,i)=>w(p)>W-(i?0:40)?cut(p,ADD):[p]),cur="",rows=[];
+parts.forEach(p=>{if(cur&&w(cur+p)>W-(rows.length?0:40)){rows.push(cur);cur=p}else cur+=p});rows.push(cur);
+rows.forEach((x,i)=>{if(i)box.append(document.createElement("br"));const e=line();draw(e,x);const v=wide(e);if(v>W)e.style.fontSize=(W/v*.98)+"em"});old.remove()})}
+/* 화살표가 줄 끝에 혼자 남지 않게 뒤의 짧은 수식과 묶기 */
+function glue(d){const W=d.clientWidth;d.querySelectorAll(".katex").forEach(k=>{const m=k.previousSibling?k:k.parentElement,t=m.previousSibling;if(!t||t.nodeType!==3||!/→\u00a0$/.test(t.data)||k.getBoundingClientRect().width>W-60)return;
+const w=document.createElement("span");w.style.whiteSpace="nowrap";t.data=t.data.slice(0,-2);w.append("→\u00a0");m.before(w);w.append(m)})}
+/* 콤마 뒤 줄바꿈 (좌표·괄호 안 콤마는 그대로) */
+function parts(m){if(/\\begin/.test(m))return[m];const o=[];let d=0,last=0;const tk=/\\left|\\right|,(?:\\qquad|\\quad|\\[ ;,]| )+|\\\{|\\\}|\\[a-zA-Z]+|\\[\s\S]|[\s\S]/g;let x;while((x=tk.exec(m))){const t=x[0];
+if(t==="{"||t==="("||t==="["||t==="\\{"||t==="\\left")d++;else if(t==="}"||t===")"||t==="]"||t==="\\}"||t==="\\right")d--;else if(t[0]===","&&t.length>1&&d<=0){o.push(m.slice(last,x.index));last=x.index+t.length}}
+o.push(m.slice(last));return o.every(v=>/[=<>]|\\(le|ge|ne|neq|leq|geq)(?![a-z])/.test(v))?o:[m]}
+function br(text){return text.split(/(\$\$[^$]*\$\$|\$[^$]*\$)/).map((t,i)=>{if(!(i%2))return t.replace(/,[ \t]+(?![ㄱ-ㅎ](?!\.))/g,"\n").replace(/,$/,"\n");const q=t.startsWith("$$")?"$$":"$";return parts(t.slice(q.length,-q.length)).map(v=>q+v+q).join("\n")}).join("")}
+/* '이므로·이면' 문장이 한 줄에 안 들어가면 결론을 다음 줄로 */
+function so(d){const W=d.clientWidth-20,stop=n=>!n||n.nodeName==="BR"||(n.nodeType===1&&(n.matches(".katex-display,.gw,svg,div,.mid")));
+for(const t of [...d.childNodes]){if(t.nodeType!==3)continue;const m=/(므로|이면|하면) +/.exec(t.data);if(!m)continue;
+let a=t,b=t;while(!stop(a.previousSibling))a=a.previousSibling;while(!stop(b.nextSibling))b=b.nextSibling;
+const seg=[];for(let n=a;;n=n.nextSibling){seg.push(n);if(n===b)break}
+const w=document.createElement("span");w.style.whiteSpace="nowrap";a.before(w);w.append(...seg);const over=w.getBoundingClientRect().width>W;w.replaceWith(...seg);
+if(over){const rest=t.splitText(m.index+m[0].length);t.data=t.data.trimEnd();rest.before(document.createElement("br"))}}}
+/* 조립제법 표: 가로줄은 세로줄 오른쪽에만, 나머지는 ㄴ자로 */
+function syn(src){let line=false,len=0;const rows=src.split("\\\\").map(r=>{const under=/\\hline/.test(r),c=r.replace(/\\hline/g,"").split("&").map(v=>v.trim());return{c,under}});
+const n=Math.max(...rows.map(r=>r.c.length));let h="";
+rows.forEach((r,i)=>{const res=r.under,next=rows[i+1]&&rows[i+1].under,c=r.c.slice();while(c.length<n)c.push("");
+let last=0;c.forEach((v,j)=>{if(v)last=j});let rem=0;
+if(res){if(last<len){last++;c[last]="0"}rem=last;len=last-1}else if(!i)len=last;
+h+="<tr>"+c.map((v,j)=>{const k=[];if(!j&&i<rows.length-1)k.push("dv");if(next&&j&&j<=len)k.push("ul");if(rem&&j===rem)k.push("rm");return'<td class="'+k.join(" ")+'">'+(v?"$"+v.replace(/</g,"&lt;")+"$":"")+"</td>"}).join("")+"</tr>"});
+return'<div class="syn"><table>'+h+"</table></div>"}
+/* 수직선: 부등식마다 높이를 다르게, 공통부분은 음영. "변수|구간,..;..|눈금" (괄호=열림, 대괄호=닫힘, 값:표기) */
+function nline(spec){const[v,body,extra=""]=spec.split("|"),pos={},lab={};
+const end=t=>{t=t.trim();const i=t.indexOf(":"),n=i<0?t:t.slice(0,i);if(/inf$/.test(n))return n[0]==="-"?-Infinity:Infinity;lab[n]=i<0?n:t.slice(i+1);return pos[n]=+n};
+const sets=body.split(";").map(x=>x.split("U").map(iv=>{iv=iv.trim();const[a,b]=iv.slice(1,-1).split("~");return{a:end(a),b:end(b),ca:iv[0]==="[",cb:iv.slice(-1)==="]"}}));
+if(extra)extra.split(";").forEach(end);
+const vals=[...new Set(Object.values(pos))].sort((a,b)=>a-b),m=vals.length,X=x=>x===-Infinity?6:x===Infinity?322:m<2?170:44+vals.indexOf(x)*(244/(m-1));
+const H=i=>30+i*20,top=H(sets.length-1)+10,Y=top,C=["#2f6fd6","#e07b1a","#8a3fb5"];
+const inSet=(S,x)=>S.some(r=>(x>r.a||(x===r.a&&r.ca))&&(x<r.b||(x===r.b&&r.cb))),all=x=>sets.every(S=>inSet(S,x));
+const pts=[-Infinity,...vals,Infinity];let o="";
+for(let i=0;i<pts.length-1;i++){const a=pts[i],b=pts[i+1],mid=a===-Infinity?b-1:b===Infinity?a+1:(a+b)/2;if(all(mid))o+=`<rect x="${X(a)}" y="${Y-H(0)}" width="${X(b)-X(a)}" height="${H(0)}" fill="#d0342c" fill-opacity=".22"/>`}
+o+=`<path d="M2 ${Y}H334" stroke="#888" stroke-width="1.2" fill="none"/><path d="M340 ${Y}l-8 -3.5v7z" fill="#888"/>`;
+let dots="";sets.forEach((S,i)=>S.forEach(r=>{const h=Y-H(i),x1=X(r.a),x2=X(r.b);let d=r.a===-Infinity?`M${x1} ${h}`:`M${x1} ${Y}V${h}`;d+=`H${x2}`;if(r.b!==Infinity)d+=`V${Y}`;o+=`<path d="${d}" stroke="${C[i%3]}" stroke-width="2" fill="none"/>`;
+[[r.a,r.ca],[r.b,r.cb]].forEach(([x,c])=>{if(isFinite(x))dots+=`<circle cx="${X(x)}" cy="${Y}" r="3.6" fill="${c?C[i%3]:"var(--card)"}" stroke="${C[i%3]}" stroke-width="1.6"/>`})}));
+const H2=Y+40,L=(x,y,t)=>`<div class="lb" style="left:${x/3.4}%;top:${y/H2*100}%;transform:translate(-50%,-50%);background:none">$${t}$</div>`;
+vals.forEach((x,i)=>{const l=i?(vals[i-1]+x)/2:x-1,r=i<m-1?(vals[i+1]+x)/2:x+1;if(all(x)&&!all(l)&&!all(r))dots+=`<circle cx="${X(x)}" cy="${Y}" r="6.5" fill="none" stroke="#d0342c" stroke-width="2.5"/>`});
+let l="";for(const n in pos)l+=L(X(pos[n]),Y+(lab[n].includes("frac")?23:15),lab[n]);l+=L(334,Y+13,v);
+return`<div class="gw nl"><svg viewBox="0 0 340 ${H2}" width="100%">${o}${dots}</svg>${l}</div>`}
+function box(title,color,text,g,F){const T=[];text=text.replace(/@N«([^»]*)»/g,(m,b)=>"@T"+(T.push(nline(b))-1)+"@");text=text.replace(/\$\$\\begin\{array\}\{r\|r+\}([\s\S]*?)\\end\{array\}\$\$/g,(m,b)=>"@T"+(T.push(syn(b))-1)+"@").replace(/\n*(@T\d+@)\n*/g,"$1");const d=document.createElement("div");d.className="s";d.style.setProperty("--k",color);
+let gi=0;d.innerHTML="<b>"+title+"</b><br>"+text.replace(/</g,"&lt;").split("$").map((t,i)=>i%2?t:t.replace(/\*\*(.+?)\*\*/g,'<span class="em">$1</span>').replace(/(?<![①②③④⑤ \t])[ \t]+(\(\d\))[ \t]+/g,"\n$1 ").replace(/[ \t]*→[ \t]*/g," →\u00a0")).join("$").split("@G").map(t=>t.trim().replace(/\n*(\$\$[^$]*\$\$)\n*/g,"$1").replace(/\n/g,"<br>")).join("@G").replace(/@G/g,()=>g?graph([].concat(g)[gi++]):"").replace("@F",F?fig(F):"");
+d.innerHTML=d.innerHTML.replace(/@T(\d+)@/g,(m,i)=>T[i]);$("out").append(d);if(window.renderMathInElement)renderMathInElement(d,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});glue(d);fit(d);so(d);document.fonts&&document.fonts.ready.then(()=>{fit(d);so(d)})}
+// 영상 풀이: 번호:[시작초,끝초,유튜브ID] (K반 전용)
+const V={};
+function video(n,box,label){const v=V[n];if(!v)return;const id=v[2];const d=document.createElement("div");d.className="s vd";d.style.setProperty("--k","#d0342c");d.innerHTML="<b>🎬 "+(label||"영상 풀이")+"</b><button>▶ 영상 보기</button><a target='_blank' rel='noopener' href='https://youtu.be/"+id+"?t="+v[0]+"'>영상이 안 나오면 유튜브에서 보기</a>";const b=d.querySelector("button");b.onclick=()=>{log("영상_"+Math.round((Date.now()-T0)/1000)+"초",n);const f=document.createElement("iframe");f.src="https://www.youtube.com/embed/"+id+"?autoplay=1&playsinline=1&rel=0&start="+v[0]+(v[1]?"&end="+v[1]:"");f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.title=(label||n+"번 영상 풀이");b.replaceWith(f)};(box||$("out")).append(d);return d}
+let cur=null;
+function place(n){const nav=$("nav"),out=$("out"),bs=[...nav.children].filter(x=>x!==out),cols=getComputedStyle(nav).gridTemplateColumns.split(" ").length,i=bs.findIndex(b=>b.textContent==n),e=Math.min(bs.length-1,Math.floor(i/cols)*cols+cols-1);bs[e].after(out);return bs[i]}
+function show(n){const q=Q[n];cur=n;$("out").classList.toggle("hw",true);for(const b of $("nav").children)b.setAttribute("aria-pressed",b.textContent==n);const pb=place(n);setTimeout(()=>{try{pb.scrollIntoView({block:"start",behavior:"smooth"})}catch(e){}},50);
+$("out").textContent="";T0=Date.now();log("문제열기",n);
+let vd;const up=()=>{if(vd)while(vd.nextSibling)$("out").insertBefore(vd.nextSibling,vd)};
+const nx=(label,fn)=>{const b=document.createElement("button");b.id="full";b.textContent=label;b.onclick=()=>{b.remove();fn()};$("out").append(b)};
+nx("❓ 힌트 보기",()=>{log("힌트_"+Math.round((Date.now()-T0)/1000)+"초",n);box("❓ 힌트","#c99520",q.h);
+nx("👉 이렇게 풀자 보기",()=>{log("이렇게풀자_"+Math.round((Date.now()-T0)/1000)+"초",n);box("📖 문제 읽기","#6b7f99",q.p.split("$").map((t,i)=>i%2?t:t.replace(/,[ \t]*/g,"\n")).join("$"));box("👉 이렇게 풀자","#3b82c4",q.d.replace(/\s*(\(\d\))\s*(?=①)/g,"\n$1\n").replace(/\s*([①②③])/g,"\n$1").trim());
+nx("📖 전체 해설 보기",()=>{log("전체풀이_"+Math.round((Date.now()-T0)/1000)+"초",n);box("✏️ 이슬샘 풀이","#3f9a63",br(q.s),q.g,q.f);q.c&&box("⚠️ 여기 조심!","#d9772b",br(q.c));box("💡 핵심 <span class=\"pt\">POINT</span>","#c99520",br(q.k));box("✅ 정답","#cc5a52",q.a);fb(n)});up()});up()});vd=video(n)}
+for(const n in Q){const b=document.createElement("button");b.textContent=n;if(V[n]){b.className="v";b.title="영상 풀이 있음"}b.onclick=()=>{if(cur==n){cur=null;$("out").textContent="";b.setAttribute("aria-pressed",false)}else show(n)};$("nav").insertBefore(b,$("out"))}
+document.fonts.load("19px Nalgae","가").finally(()=>{try{me=JSON.parse(localStorage.getItem("iseul_code_k")||"null")}catch(e){me=null}me&&me.n&&Object.values(CODES).includes(me.c)?start():gate()});
+</script></body></html>
