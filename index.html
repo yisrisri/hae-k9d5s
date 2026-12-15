@@ -1421,7 +1421,7 @@ if(n===596)q.s=q.s.replace(/^① /m,"").replace(/^② /m,"ⅰ) ").replace(/^둘�
 if(n===736)q.s=q.s.replace(/^① /m,"").replace(/^② /m,"ⅰ) ").replace(/^(?=\$x\^2\+2x-4<4\$ 에서)/m,"ⅱ) ");
 q.s=q.s.replace(/^([①②③④]) (.*)$/gm,(m,c,t)=>c==="①"||c==="②"||(c==="③"&&t.includes("일 때"))?R[c]+" "+t:t);
 q.k=q.k.replace("작은 범위부터 ①②③","작은 범위부터 차례대로");});
-Q[733].s+="\n\n◆ 다른 풀이 ($|x|=t$ 로 치환)\n"+String.raw`① $|x|=t$ 로 놓으면 $t\ge0$
+Q[733].s+="\n**다른 풀이**\n"+String.raw`① $|x|=t$ 로 놓으면 $t\ge0$
 $x^2=|x|^2=t^2$ 이므로
 $$t^2-t-2<0$$
 $$(t-2)(t+1)<0$$
