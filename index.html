@@ -66,7 +66,7 @@ const r=String.raw;
 // h:힌트 p:문제읽기 d:설계 s:풀이 g:그래프 c:검산 k:POINT a:답
 const Q={};
 const E=(n,h,p,d,s,k,a,c,g)=>{Q[n]=Object.assign({h,p,d,s,k,a},c?{c}:{},g?{g}:{})};
-const NL=(spec)=>"@N«x|"+spec+"»";
+const NL=(spec)=>"@N«x|"+spec+"»";const NU=(spec)=>"@N«x!|"+spec+"»";
 // 이차함수 그래프: 앞계수 a, x절편 r1,r2 (라벨 포함)
 const PR=(a,r1,r2,l1,l2)=>{const f=x=>a*(x-r1)*(x-r2),m=(r1+r2)/2,w=Math.max((r2-r1)/2*1.7,1.5),lo=Math.min(m-w,-1),hi=Math.max(m+w,1);
 return {h:"x",v:"y",x:[lo,hi],c:[[f,m-w,m+w]],pt:[[r1,0,l1===undefined?""+r1:l1],[r2,0,l2===undefined?""+r2:l2]]}};
@@ -311,7 +311,7 @@ $$x<\dfrac32$$
 $x\ge1$ 과 겹치면
 $$1\le x<\dfrac32$$
 ④ 세 범위를 합쳐요.
-${NL(r`(-0.5:-\dfrac12~1.5:\dfrac32)|0;1`)}
+${NU(r`(-0.5:-\dfrac12~0);[0~1);[1~1.5:\dfrac32)`)}
 $$\therefore\ -\dfrac12<x<\dfrac32$$`,r`경우끼리는 합치고, 조건과는 겹치는 부분`,r`(i) $-\dfrac12<x<0$
 (ii) $0\le x<1$
 (iii) $1\le x<\dfrac32$
@@ -334,7 +334,7 @@ $$(x+1)-(x-4)<3$$
 $$5<3\quad(\text{거짓})$$
 해가 없어요.
 (4) 합치면
-${NL("(-inf~3)|-1;4")}
+${NU("(-inf~-1);[-1~3)")}
 $$\therefore\ x<3$$`,r`항상 참이면 그 범위 전체, 거짓이면 해 없음`,r`(1) $x<-1$
 (2) $-1\le x<3$
 (3) 해 없음
@@ -464,7 +464,7 @@ ${r1}
 ② $${c0[1]}$ 일 때
 ${r2}
 ③ 두 경우를 합쳐요.
-${NL(line)}
+${NU(line)}
 $$\therefore\ ${fin}$$`,r`**왼쪽이 절댓값이고 오른쪽에** $x$ **가 있을 때는 601~609번처럼 바로 풀면 안 돼요. 꼭 범위 나누기!**`,a,c);
 const HA=r`절댓값 안이 $0$ 이 되는 값을 기준으로 나눠요.`;
 const HB=r`절댓값 옆에 $x$ 가 있으면 한 번에 못 풀어요. 범위 나누기!`;
@@ -473,7 +473,7 @@ one(625,r`$|3x-2|\le x+6$ 의 해 $a\le x\le b$
 $$x\le4$$
 $$\dfrac23\le x\le4$$`,r`$$-3x+2\le x+6$$
 $$x\ge-1$$
-$$-1\le x<\dfrac23$$`,"[-1~4]",r`-1\le x\le4,\quad a+b=3`,r`③ $3$`);
+$$-1\le x<\dfrac23$$`,r`[0.67:\dfrac23~4];[-1~0.67:\dfrac23)`,r`-1\le x\le4,\quad a+b=3`,r`③ $3$`);
 one(626,r`$|1-x|<4x-1$ 의 해 $x>k$
 구하는 것: $k$`,HB,[r`x\ge1`,r`x<1`],r`$|1-x|=x-1$
 $$x-1<4x-1$$
@@ -481,25 +481,25 @@ $$x>0$$
 $$x\ge1$$`,r`$|1-x|=1-x$
 $$1-x<4x-1$$
 $$x>\dfrac25$$
-$$\dfrac25<x<1$$`,r`(0.4:\dfrac25~inf)|1`,r`x>\dfrac25,\quad k=\dfrac25`,r`② $\dfrac25$`);
+$$\dfrac25<x<1$$`,r`[1~inf);(0.4:\dfrac25~1)`,r`x>\dfrac25,\quad k=\dfrac25`,r`② $\dfrac25$`);
 one(627,r`$2|x-3|+x\ge9$
 구하는 것: 자연수 $x$ 의 최솟값`,HB,[r`x\ge3`,r`x<3`],r`$$2(x-3)+x\ge9$$
 $$x\ge5$$`,r`$$-2(x-3)+x\ge9$$
-$$x\le-3$$`,"(-inf~-3]U[5~inf)",r`(\text{최솟값})=5`,r`⑤ $5$`,r`$x\le-3$ 에는 자연수가 없어요.`);
+$$x\le-3$$`,"[5~inf);(-inf~-3]",r`(\text{최솟값})=5`,r`⑤ $5$`,r`$x\le-3$ 에는 자연수가 없어요.`);
 one(628,r`$|3x-1|-5\le x$ 의 해 $a\le x\le b$
 구하는 것: $a-b$`,HB,[r`x\ge\dfrac13`,r`x<\dfrac13`],r`$$3x-6\le x$$
 $$\dfrac13\le x\le3$$`,r`$$-3x-4\le x$$
-$$-1\le x<\dfrac13$$`,"[-1~3]",r`-1\le x\le3,\quad a-b=-4`,r`① $-4$`);
+$$-1\le x<\dfrac13$$`,r`[0.33:\dfrac13~3];[-1~0.33:\dfrac13)`,r`-1\le x\le3,\quad a-b=-4`,r`① $-4$`);
 one(629,r`$|3-x|\le10-x$
 구하는 것: 자연수 $x$ 의 개수`,HB,[r`x\ge3`,r`x<3`],r`$$x-3\le10-x$$
 $$3\le x\le\dfrac{13}2$$`,r`$$3-x\le10-x$$
 항상 참이므로
-$$x<3$$`,r`(-inf~6.5:\dfrac{13}2]`,r`x\le\dfrac{13}2,\quad 6\text{개}`,r`④ $6$`,r`자연수는 $1$ 부터 $6$ 까지예요.`);
+$$x<3$$`,r`[3~6.5:\dfrac{13}2];(-inf~3)`,r`x\le\dfrac{13}2,\quad 6\text{개}`,r`④ $6$`,r`자연수는 $1$ 부터 $6$ 까지예요.`);
 // 절댓값 2개: 작은 범위부터
 const two=(n,h,p,cs,line,fin,a,c,head)=>E(n,h,p,r`① 기준값 찾기 ② 작은 범위부터 풀기 ③ 합치기`,
 (head||"")+cs+r`
 합치면
-${NL(line)}
+${NU(line)}
 $$\therefore\ ${fin}$$`,r`작은 범위부터 ①②③`,a,c);
 E(630,r`$y=|x-2|+|x|$ 의 그래프를 그려요.`,r`$|x-2|+|x|<4$ 의 해 $a<x<b$
 구하는 것: $b-a$`,r`① 그래프 ② 직선 $y=4$ 와 비교 ③ 해`,r`$y=|x-2|+|x|$ 로 놓으면
@@ -553,7 +553,7 @@ $$-(x-2)+(x+1)<x+3$$
 $$0<x<2$$
 ③ $x\ge2$ 일 때
 $$(x-2)+(x+1)<x+3$$
-$$2\le x<4$$`,"(0~4)|-1;2","0<x<4",r`$0<x<4$`,"",r`$\sqrt{(x+1)^2}=|x+1|$ 이므로
+$$2\le x<4$$`,"(0~2);[2~4)","0<x<4",r`$0<x<4$`,"",r`$\sqrt{(x+1)^2}=|x+1|$ 이므로
 $$|x-2|+|x+1|<x+3$$
 `);
 E(634,r`$y=|x|+|x-3|$ 의 그래프를 그려요.`,r`$|x|+|x-3|\ge5$ 의 해가 $x\le a$ 또는 $x\ge b$
@@ -583,7 +583,7 @@ $$x\le-1$$
 $$x=-1$$
 ③ $x\ge\dfrac34$ 일 때
 $$4(x+1)-(4x-3)\le-7$$
-$7\le-7$ 은 거짓`,"(-inf~-1]",r`x\le-1`+r`,\quad \dfrac{1-k}5=-1,\quad k=6`,r`③ $6$`);
+$7\le-7$ 은 거짓`,"(-inf~-1);[-1~-1]",r`x\le-1`+r`,\quad \dfrac{1-k}5=-1,\quad k=6`,r`③ $6$`);
 two(636,r`$\sqrt{x^2-4x+4}=|x-2|$`,r`$|x+1|+\sqrt{x^2-4x+4}<x+2$
 구하는 것: 해`,r`① $x<-1$ 일 때
 $$-(x+1)-(x-2)<x+2$$
@@ -593,7 +593,7 @@ $$(x+1)-(x-2)<x+2$$
 $$1<x<2$$
 ③ $x\ge2$ 일 때
 $$(x+1)+(x-2)<x+2$$
-$$2\le x<3$$`,"(1~3)|-1;2","1<x<3",r`③ $1<x<3$`,"",r`$\sqrt{x^2-4x+4}=\sqrt{(x-2)^2}=|x-2|$
+$$2\le x<3$$`,"(1~2);[2~3)","1<x<3",r`③ $1<x<3$`,"",r`$\sqrt{x^2-4x+4}=\sqrt{(x-2)^2}=|x-2|$
 `);
 // 637~649 그래프 읽기
 E(637,r`정리한 뒤 $x^2$ 항이 남는지 봐요.`,r`ㄱ. $-2x^2-3<x(1-2x)$
@@ -1268,7 +1268,7 @@ $$x^2+x-2<0$$
 $$(x+2)(x-1)<0$$
 $$-2<x<0$$
 ③ 
-${NL("(-2~2)|0")}
+${NU("[0~2);(-2~0)")}
 $$-2<x<2$$
 $$\therefore\ \dfrac\beta\alpha=-1$$`,r`절댓값 안의 부호로 나눈다`,r`$-1$`);
 E(734,r`$x=5$ 를 기준으로 나눠요.`,r`$x^2-5x\le|x-5|$
@@ -1511,13 +1511,13 @@ if(res){if(last<len){last++;c[last]="0"}rem=last;len=last-1}else if(!i)len=last;
 h+="<tr>"+c.map((v,j)=>{const k=[];if(!j&&i<rows.length-1)k.push("dv");if(next&&j&&j<=len)k.push("ul");if(rem&&j===rem)k.push("rm");return'<td class="'+k.join(" ")+'">'+(v?"$"+v.replace(/</g,"&lt;")+"$":"")+"</td>"}).join("")+"</tr>"});
 return'<div class="syn"><table>'+h+"</table></div>"}
 /* 수직선: 부등식마다 높이를 다르게, 공통부분은 음영. "변수|구간,..;..|눈금" (괄호=열림, 대괄호=닫힘, 값:표기) */
-function nline(spec){const[v,body,extra=""]=spec.split("|"),pos={},lab={};
+function nline(spec){let[v,body,extra=""]=spec.split("|");const UN=v.endsWith("!");if(UN)v=v.slice(0,-1);const pos={},lab={};
 const end=t=>{t=t.trim();const i=t.indexOf(":"),n=i<0?t:t.slice(0,i);if(/inf$/.test(n))return n[0]==="-"?-Infinity:Infinity;lab[n]=i<0?n:t.slice(i+1);return pos[n]=+n};
 const sets=body.split(";").map(x=>x.split("U").map(iv=>{iv=iv.trim();const[a,b]=iv.slice(1,-1).split("~");return{a:end(a),b:end(b),ca:iv[0]==="[",cb:iv.slice(-1)==="]"}}));
 const mk={};if(extra)extra.split(";").forEach(t=>{t=t.trim();const sg=/[+-]$/.test(t)&&!/^-?[\d.]+$/.test(t)?t.slice(-1):"",u=sg?t.slice(0,-1):t;end(u);if(sg)mk[+u.split(":")[0]]=sg});
 const vals=[...new Set(Object.values(pos))].sort((a,b)=>a-b),m=vals.length,X=x=>x===-Infinity?6:x===Infinity?322:m<2?170:44+vals.indexOf(x)*(244/(m-1));
 const H=i=>30+i*20,top=H(sets.length-1)+10,Y=top,C=["#2f6fd6","#e07b1a","#8a3fb5"];
-const inSet=(S,x)=>S.some(r=>(x>r.a||(x===r.a&&r.ca))&&(x<r.b||(x===r.b&&r.cb))),all=x=>sets.every(S=>inSet(S,x));
+const inSet=(S,x)=>S.some(r=>(x>r.a||(x===r.a&&r.ca))&&(x<r.b||(x===r.b&&r.cb))),all=x=>UN?sets.some(S=>inSet(S,x)):sets.every(S=>inSet(S,x));
 const pts=[-Infinity,...vals,Infinity];let o="";
 for(let i=0;i<pts.length-1;i++){const a=pts[i],b=pts[i+1],mid=a===-Infinity?b-1:b===Infinity?a+1:(a+b)/2;if(all(mid))o+=`<rect x="${X(a)}" y="${Y-H(0)}" width="${X(b)-X(a)}" height="${H(0)}" fill="#d0342c" fill-opacity=".22"/>`}
 o+=`<path d="M2 ${Y}H334" stroke="#888" stroke-width="1.2" fill="none"/><path d="M340 ${Y}l-8 -3.5v7z" fill="#888"/>`;
