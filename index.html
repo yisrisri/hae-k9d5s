@@ -1200,64 +1200,59 @@ $$x^2-mx+3\ne0$$
 ② 이차방정식 $x^2-mx+3=0$ 의
 해(실근)가 없다.
 따라서 $D<0$
-@P«u:$D<0$»
 $$D=m^2-12<0$$
 ③ $-2\sqrt3<m<2\sqrt3$
 $2\sqrt3=3.4\cdots$
 정수는 $-3$ 부터 $3$ 까지
 $$\therefore\ 7\text{개}$$`,r`안 만남 ⇔ $D<0$`,r`$7$`);
-pos(728,r`$y=x^2+(2-m)x+1$ 이 $x$ 축과 안 만남
-구하는 것: $m$ 의 범위`,r`$D<0$`,r`① $x^2+(2-m)x+1=0$
+E(728,r`$D<0$`,r`$y=x^2+(2-m)x+1$ 이 $x$ 축과 안 만남
+구하는 것: $m$ 의 범위`,r`① 식 세우기 ② 판별식으로 범위 구하기`,r`① $x^2+(2-m)x+1=0$
 @P«u:$D<0$»
 ② 
 $$D=(2-m)^2-4<0$$
-③ $-2<2-m<2$
+$$-2<2-m<2$$
 $$\therefore\ 0<m<4$$`,r`안 만남 ⇔ $D<0$`,r`$0<m<4$`);
 // 729~732 제한된 범위
 const gr=(f,lo,hi,pts,xl)=>({ny:1,h:"x",v:"y",x:[Math.min(lo-1,-1),hi+1],c:[[f,lo,hi]],dash:f,pt:pts,xl:xl||[]});
 const RK=r`제한된 범위 → 최솟값(최댓값)만 확인`;
 E(729,r`범위 안의 **최솟값**이 양수면 돼요.`,r`$-1\le x\le3$ 에서 $x^2-4x+2a^2-a+1>0$ 이 항상 성립
-구하는 것: $a$ 의 범위`,r`① $f(x)$ 의 축 ② 범위 안 최솟값 ③ 부등식`,
+구하는 것: $a$ 의 범위`,r`① $f(x)$ 의 축 ② 최솟값으로 부등식 풀기`,
 r`① 
 $$f(x)=(x-2)^2+2a^2-a-3$$
 축 $x=2$ 는 범위 안
 @G
 ② 최솟값은 $f(2)=2a^2-a-3$
-③ 
 $$2a^2-a-3>0$$
 $$(2a-3)(a+1)>0$$
 $$\therefore\ a<-1\ \text{또는}\ a>\dfrac32$$`,RK,r`$a<-1$ 또는 $a>\dfrac32$`,"",gr(x=>(x-2)*(x-2)+1,-1,3,[[2,1,r`f(2)`]],[[-1,"-1",1],[3,"3",1]]));
 E(730,r`한쪽으로 모은 뒤 최솟값을 봐요.`,r`$-4\le x\le-2$ 에서 $x^2+3x-1>x-4a^2$ 이 항상 성립
-구하는 것: 자연수 $a$ 의 최솟값`,r`① 정리 ② 최솟값 ③ $a$`,
+구하는 것: 자연수 $a$ 의 최솟값`,r`① 정리 ② 최솟값으로 $a$ 구하기`,
 r`① 
 $$f(x)=x^2+2x-1+4a^2>0$$
 $$f(x)=(x+1)^2+4a^2-2$$
 ② 축 $x=-1$ 은 범위 밖 (오른쪽)
 @G
 최솟값은 $f(-2)=4a^2-1$
-③ 
 $$4a^2-1>0$$
 $$\therefore\ (\text{최솟값})=1$$`,RK,r`① $1$`,"",{ny:1,h:"x",v:"y",x:[-5,2],c:[[x=>(x+1)*(x+1)+2,-4,-2]],dash:x=>(x+1)*(x+1)+2,pt:[[-2,3,r`f(-2)`]],xl:[[-4,"-4",1],[-2,"-2",1]]});
 E(731,r`$<0$ 은 **최댓값**이 음수면 돼요.`,r`$0\le x\le2$ 에서 $2x^2-4x+a^2-3a+2<0$ 이 항상 성립
-구하는 것: $a$ 의 범위`,r`① 축 ② 최댓값 ③ 부등식`,
+구하는 것: $a$ 의 범위`,r`① 축 ② 최댓값으로 부등식 풀기`,
 r`① 
 $$f(x)=2(x-1)^2+a^2-3a$$
 축 $x=1$ 은 범위의 가운데
 @G
 ② 최댓값은 양 끝
 $$f(0)=f(2)=a^2-3a+2$$
-③ 
 $$a^2-3a+2<0$$
-$$\therefore\ 1<a<2$$`,RK,r`$1<a<2$`,"",gr(x=>2*(x-1)*(x-1)-3,0,2,[[2,-1,r`f(2)`]]));
+$$\therefore\ 1<a<2$$`,RK,r`$1<a<2$`,"",gr(x=>2*(x-1)*(x-1)-3,0,2,[[0,-1,r`f(0)`],[2,-1,r`f(2)`]]));
 E(732,r`범위 안의 최솟값이 $0$ 이상이면 돼요.`,r`$2\le x\le5$ 에서 $-x^2+2x+2k\ge0$ 이 항상 성립
-구하는 것: 정수 $k$ 의 최솟값`,r`① 축 ② 최솟값 ③ $k$`,
+구하는 것: 정수 $k$ 의 최솟값`,r`① 축 ② 최솟값으로 $k$ 구하기`,
 r`① 
 $$f(x)=-(x-1)^2+2k+1$$
 축 $x=1$ 은 범위 왼쪽
 @G
 ② 오른쪽으로 갈수록 내려가므로 최솟값은
 $$f(5)=2k-15$$
-③ 
 $$2k-15\ge0$$
 $$k\ge\dfrac{15}2$$
 $$\therefore\ (\text{최솟값})=8$$`,RK,r`$8$`,"",gr(x=>-(x-1)*(x-1)+17,2,5,[[5,1,r`f(5)`]],[[2,"2",1]]));
@@ -1276,17 +1271,6 @@ $$-2<x<0$$
 ${NL("(-2~2)|0")}
 $$-2<x<2$$
 $$\therefore\ \dfrac\beta\alpha=-1$$`,r`절댓값 안의 부호로 나눈다`,r`$-1$`);
-Q[733].o=r`① $|x|=t$ 로 놓으면 $t\ge0$
-$x^2=|x|^2=t^2$ 이므로
-$$t^2-t-2<0$$
-$$(t-2)(t+1)<0$$
-$$-1<t<2$$
-② $t\ge0$ 이므로
-$$0\le t<2$$
-$$0\le|x|<2$$
-③ $|x|<2$ 이므로
-$$-2<x<2$$
-$$\therefore\ \dfrac\beta\alpha=-1$$`;
 E(734,r`$x=5$ 를 기준으로 나눠요.`,r`$x^2-5x\le|x-5|$
 구하는 것: 정수 $x$ 의 개수`,r`① $x\ge5$ ② $x<5$ ③ 합치기`,
 r`① $x\ge5$ 일 때
@@ -1437,6 +1421,17 @@ if(n===596)q.s=q.s.replace(/^① /m,"").replace(/^② /m,"ⅰ) ").replace(/^둘�
 if(n===736)q.s=q.s.replace(/^① /m,"").replace(/^② /m,"ⅰ) ").replace(/^(?=\$x\^2\+2x-4<4\$ 에서)/m,"ⅱ) ");
 q.s=q.s.replace(/^([①②③④]) (.*)$/gm,(m,c,t)=>c==="①"||c==="②"||(c==="③"&&t.includes("일 때"))?R[c]+" "+t:t);
 q.k=q.k.replace("작은 범위부터 ①②③","작은 범위부터 차례대로");});
+Q[733].s+="\n\n◆ 다른 풀이 ($|x|=t$ 로 치환)\n"+String.raw`① $|x|=t$ 로 놓으면 $t\ge0$
+$x^2=|x|^2=t^2$ 이므로
+$$t^2-t-2<0$$
+$$(t-2)(t+1)<0$$
+$$-1<t<2$$
+② $t\ge0$ 이므로
+$$0\le t<2$$
+$$0\le|x|<2$$
+③ $|x|<2$ 이므로
+$$-2<x<2$$
+$$\therefore\ \dfrac\beta\alpha=-1$$`;
 const FORM="https://docs.google.com/forms/d/e/1FAIpQLSe_-ZDQCsJPoygNVbzCdIXwV59EbY57s-dg1EzUOxn-xlVN3g/formResponse";
 const CODES={"5c84e6614d5f1cbda88a1c94edcf70744ae2d23208424f37587e0ea7ef9c16df":"목토K","ccbc0e6939c3f7ceadecf96df91e7cf0012f16bddc70c275f2ac9450dc2be092":"목토K","67014e721b5a8b757bc30db48d6312a1684f84bd7f4bc83bd70c4535b6c85831":"목토K","dd293cddc54bf4d87953d3567d662acd7efb3e9cf4983fdd4b151441aface2bb":"목토K","f8fd6cd14fd72a6ee4abe69d4378afbe081296ddadae8b9a379e41ec8a4bd4da":"목토K","63fc9a82e1a5909252cc99599e28750542240e640652fd78bbd68e51a06de61b":"목토K","00919f1e093075e92520fb5b4f6fba7f14c93d4099bed292e7890c67981c7741":"목토K","b31f8bf26ff65adea35face15931fcd84c826aa1ac3b2cd6cbb8b05dd0d21245":"목토K","629f4e65c0512be7df911974a9c93bff93bba2cba3ab5c5ebb81d480950040c4":"목토K","6e7bdfcea5861d367a52a0fb9384b313f07f7f6caeea1d5a9dd9cb7020f2954e":"선생님"};
 let T0=0,me=null,quiet=false;
@@ -1559,7 +1554,7 @@ let vd;const up=()=>{if(vd)while(vd.nextSibling)$("out").insertBefore(vd.nextSib
 const nx=(label,fn)=>{const b=document.createElement("button");b.id="full";b.textContent=label;b.onclick=()=>{b.remove();fn()};$("out").append(b)};
 nx("❓ 힌트 보기",()=>{log("힌트_"+Math.round((Date.now()-T0)/1000)+"초",n);box("❓ 힌트","#c99520",q.h);
 nx("👉 이렇게 풀자 보기",()=>{log("이렇게풀자_"+Math.round((Date.now()-T0)/1000)+"초",n);box("📖 문제 읽기","#6b7f99",q.p.split("$").map((t,i)=>i%2?t:t.replace(/,[ \t]*/g,"\n")).join("$"));box("👉 이렇게 풀자","#3b82c4",q.d.replace(/\s*(\(\d\))\s*(?=①)/g,"\n$1\n").replace(/\s*([①②③])/g,"\n$1").trim());
-nx("📖 전체 해설 보기",()=>{log("전체풀이_"+Math.round((Date.now()-T0)/1000)+"초",n);box("✏️ 이슬샘 풀이","#3f9a63",br(q.s),q.g,q.f);q.o&&box("🔁 다른 풀이","#8a6bd0",br(q.o));q.c&&box("⚠️ 여기 조심!","#d9772b",br(q.c));box("💡 핵심 <span class=\"pt\">POINT</span>","#c99520",br(q.k));box("✅ 정답","#cc5a52",q.a);fb(n)});up()});up()});vd=video(n)}
+nx("📖 전체 해설 보기",()=>{log("전체풀이_"+Math.round((Date.now()-T0)/1000)+"초",n);box("✏️ 이슬샘 풀이","#3f9a63",br(q.s),q.g,q.f);q.c&&box("⚠️ 여기 조심!","#d9772b",br(q.c));box("💡 핵심 <span class=\"pt\">POINT</span>","#c99520",br(q.k));box("✅ 정답","#cc5a52",q.a);fb(n)});up()});up()});vd=video(n)}
 for(const n in Q){const b=document.createElement("button");b.textContent=n;if(V[n]){b.className="v";b.title="영상 풀이 있음"}b.onclick=()=>{if(cur==n){cur=null;$("out").textContent="";b.setAttribute("aria-pressed",false)}else show(n)};$("nav").insertBefore(b,$("out"))}
 document.fonts.load("19px Nalgae","가").finally(()=>{try{me=JSON.parse(localStorage.getItem("iseul_code_k")||"null")}catch(e){me=null}me&&me.n&&Object.values(CODES).includes(me.c)?start():gate()});
 </script></body></html>
