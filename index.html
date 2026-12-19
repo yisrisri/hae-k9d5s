@@ -53,7 +53,7 @@ svg[role=img]{display:block;width:100%;max-width:360px;margin:6px auto;fill:var(
 .em{color:#d0342c;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 #nav button.v{position:relative}#nav button.v::before{content:"★";position:absolute;top:1px;left:5px;font-size:10px;line-height:1;color:#e0a100}#nav button.v[aria-pressed=true]::before{color:var(--bg)}
 .vd iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:8px;margin:6px 0 2px}.vd button{width:100%;margin:6px 0 2px}.vd a{font-size:13px;color:var(--main)}
-#bmbar{margin:10px 0 0}#bmbar button{width:100%;font-size:14px}.bmt{width:100%;margin:0 0 8px;padding:6px 0;font-size:14px}#nav button.bm{border-bottom:3px solid #e0a100}#nav button[hidden]{display:none}#nav button.sm{border-top:3px solid #3b82c4}.act{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 8px}.act .bmt{margin:0;font-size:13px;padding:6px 2px}#simbar{margin:8px 0 0}#simbar>button{width:100%;font-size:14px}#simp .s{margin:8px 0 0}#simp .simm{margin:6px 0;font-size:13px;color:var(--sub);line-height:1.6}.simc{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.simc button{padding:4px 12px;font-size:14px}.simgo{width:100%;margin-top:6px}
+#bmbar{margin:10px 0 0}#bmbar button{width:100%;font-size:14px}.bmt{width:100%;margin:0 0 8px;padding:6px 0;font-size:14px}#nav button.bm{border-bottom:3px solid #e0a100}#nav button[hidden]{display:none}#nav button.sm{border-top:3px solid #3b82c4}.act{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 8px}.act .bmt{margin:0;font-size:13px;padding:6px 2px}#simbar{margin:8px 0 0}#simbar>button{width:100%;font-size:14px}#simp .s{margin:8px 0 0}#simp .simm{margin:6px 0;font-size:13px;color:var(--sub);line-height:1.6}.simc{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.simc button{padding:4px 12px;font-size:14px}.simgo{width:100%;margin-top:6px}.simu{margin:8px 0 0;font-size:13px;font-weight:700;color:#3b82c4}
 </style></head><body><main>
 <header><img class="ch" src="iseul-character.png" alt="이슬샘"><span class="tag">학림수학</span><h1>수학은 이슬샘~!</h1><div class="sub">이슬샘 문제 해설집<br>(K반 공수1 정규수업)</div><span class="chip">문제풀이&amp;강의영상</span></header>
 <section id="gate" hidden></section><div id="app" hidden><div id="who"></div><nav id="unit"></nav><script src="/hae-k4t8n/units.js"></script><p class="intro">이 페이지는 이슬샘 수업을 듣는 친구들을 위해 만들었어요.<br>개념이 헷갈리면 <b>개념영상</b> 🎬 부터 보고 오세요!<br><b>해설부터 보면 내 실력이 안 늘어요!</b><br>끝까지 고민해 보고, 꼭 막힐 때만<br><b>힌트 → 이렇게 풀자 → 전체 해설</b> 순서로 열어 보세요.😊<br><b>🔒 외부 공유 금지!</b> 우리 반 친구들만 봐요.</p><p class="guide"><b>①</b> 문제 번호 선택 → <b>②</b> 힌트 보기 → <b>③</b> 이렇게 풀자 →<br><b>④</b> 스스로 풀고 전체 해설로 확인</p>
@@ -1457,19 +1457,22 @@ function simWeek(){const k=new Date(Date.now()+9*36e5),D=SIMDOW[me&&me.c]??3,d=n
 function simLoad(){const w=simWeek();SIMW=w.id;SIMLBL=w.label;try{SIM=JSON.parse(localStorage.getItem("iseul_sim_"+me.n+"_"+w.id)||"null")||{}}catch(e){SIM={}}if(typeof SIM!="object")SIM={};SIM.sel=SIM.sel||{};SIM.sent=SIM.sent||{}}
 function simSave(){try{localStorage.setItem("iseul_sim_"+me.n+"_"+SIMW,JSON.stringify(SIM))}catch(e){}}
 function simTotal(){let t=0;for(const k in SIM.sel)t+=(SIM.sel[k]||[]).length;return t}
-function simDel(n){const l=SIM.sel[REPO]||[],i=l.indexOf(n);if(i>=0)l.splice(i,1);SIM.sel[REPO]=l;simSave();simPaint()}
-function simGo(){const l=(SIM.sel[REPO]||[]).slice();log("유사문제신청",REPO+"|"+l.join(","));SIM.sent[REPO]=l;simSave();simPaint()}
-function simPanel(){const p=$("simp");p.textContent="";const sel=SIM.sel[REPO]||[],sent=SIM.sent[REPO],key=a=>JSON.stringify([...a].sort()),same=sent&&key(sent)==key(sel);
+const SIMNAME={"hae-k4t8n":"이차방정식·이차함수","hae-k7p2w":"여러가지 방정식","hae-k9d5s":"여러가지 부등식","hae-k6m3v":"경우의 수·순열·조합"};
+const simKey=a=>JSON.stringify([...(a||[])].sort());
+function simRepos(){const o=[REPO];for(const k of [...Object.keys(SIMNAME),...Object.keys(SIM.sel),...Object.keys(SIM.sent)])if(!o.includes(k))o.push(k);return o}
+function simDirty(){return simRepos().filter(r=>simKey(SIM.sel[r])!=simKey(SIM.sent[r]))}
+function simDel(r,n){const l=SIM.sel[r]||[],i=l.indexOf(n);if(i>=0)l.splice(i,1);SIM.sel[r]=l;simSave();simPaint()}
+function simGo(){simDirty().forEach((r,i)=>{const l=(SIM.sel[r]||[]).slice();SIM.sent[r]=l;setTimeout(()=>log("유사문제신청",r+"|"+l.join(",")),i*300)});SIM.at=Date.now();simSave();simPaint()}
+function simPanel(){const p=$("simp");p.textContent="";const dirty=simDirty();
 const d=document.createElement("div");d.className="s";d.style.setProperty("--k","#3b82c4");
 const h=document.createElement("b");h.textContent="📨 이번 주 유사문제 신청";d.append(h);
 const m=document.createElement("p");m.className="simm";m.textContent="마감 "+SIMLBL+" · 이번 주 "+simTotal()+"/"+SIMMAX+"문제 (모든 단원 합쳐서)\n선생님이 출력해서 수업 때 나눠줘요. 마감 전에는 바꿔서 다시 보낼 수 있어요.";m.style.whiteSpace="pre-line";d.append(m);
-const row=document.createElement("div");row.className="simc";
-if(!sel.length)row.textContent="선택한 문제가 없어요. 문제를 열고 '🔁 유사문제 신청'을 눌러요.";
-else sel.forEach(n=>{const c=document.createElement("button");c.textContent=n+" ✕";c.onclick=()=>simDel(n);row.append(c)});
-d.append(row);
-if(sel.length&&!sent){const w=document.createElement("p");w.className="simm";w.textContent="⚠️ 아래 보내기를 눌러야 신청돼요!";d.append(w)}
-const go=document.createElement("button");go.className="simgo";go.disabled=!!same||(!sel.length&&!sent);
-go.textContent=same?"✅ 보냈어요":sent?"✏️ 수정해서 다시 보내기":"📨 샘에게 보내기";go.onclick=simGo;d.append(go);p.append(d)}
+let any=false;
+for(const r of simRepos()){const l=SIM.sel[r]||[];if(!l.length)continue;any=true;const t=document.createElement("div");t.className="simu";t.textContent=SIMNAME[r]||r;d.append(t);const row=document.createElement("div");row.className="simc";l.forEach(n=>{const c=document.createElement("button");c.textContent=n+" ✕";c.onclick=()=>simDel(r,n);row.append(c)});d.append(row)}
+if(!any){const e=document.createElement("p");e.className="simm";e.textContent="선택한 문제가 없어요. 문제를 열고 '🔁 유사문제 신청'을 눌러요.";d.append(e)}
+if(dirty.length){const w=document.createElement("p");w.className="simm";w.textContent=SIM.at?"⚠️ 바뀐 내용은 다시 보내야 반영돼요!":"⚠️ 아래 보내기를 눌러야 신청돼요!";d.append(w)}
+const go=document.createElement("button");go.className="simgo";go.disabled=!dirty.length;
+go.textContent=!dirty.length&&SIM.at?"✅ 보냈어요":SIM.at?"✏️ 수정해서 다시 보내기":"📨 샘에게 보내기";go.onclick=simGo;d.append(go);p.append(d)}
 function simPaint(){if(!simOn())return;if(simWeek().id!=SIMW)simLoad();const sel=SIM.sel[REPO]||[];for(const b of $("nav").children)if(b!==$("out"))b.classList.toggle("sm",sel.includes(b.textContent));$("simf").textContent="📨 이번 주 유사문제 신청 ("+simTotal()+"/"+SIMMAX+")";if(!$("simp").hidden)simPanel()}
 function simBtn(n){const b=document.createElement("button");b.className="bmt";const f=()=>{const on=(SIM.sel[REPO]||[]).includes(n);b.setAttribute("aria-pressed",on);b.textContent=on?"🔁 신청 취소":"🔁 유사문제 신청"};f();
 b.onclick=()=>{const l=SIM.sel[REPO]=SIM.sel[REPO]||[],i=l.indexOf(n);if(i<0){if(simTotal()>=SIMMAX){b.textContent="⚠️ 이번 주 5문제까지예요";setTimeout(f,2000);return}l.push(n)}else l.splice(i,1);simSave();f();simPaint()};return b}
