@@ -1452,12 +1452,12 @@ f.textContent="🔖 저장한 문제만 보기 ("+c+")";f.disabled=!c&&!only}
 function bmBtn(n){const b=document.createElement("button");b.className="bmt";const f=()=>{const on=BM.includes(n);b.setAttribute("aria-pressed",on);b.textContent=on?"🔖 저장됨 (누르면 해제)":"🔖 다시 볼 문제로 저장"};f();
 b.onclick=()=>{const i=BM.indexOf(n);if(i<0){BM.push(n);log("북마크저장",n)}else{BM.splice(i,1);log("북마크해제",n)}bmSave();f();bmPaint()};return b}
 const SIMMAX=5,SIMDOW={"수금A":4,"윈터A":4,"목토K":3};let SIM={sel:{},sent:{}},SIMW="",SIMLBL="";
-const simOn=()=>!!me&&(me.c=="선생님"||me.c=="테스트");
+const simOn=()=>!!me;
 function simWeek(){const k=new Date(Date.now()+9*36e5),D=SIMDOW[me&&me.c]??3,d=new Date(k.getTime()+((D-k.getUTCDay()+7)%7)*864e5),z=x=>String(x).padStart(2,"0");return{id:d.getUTCFullYear()+"-"+z(d.getUTCMonth()+1)+"-"+z(d.getUTCDate()),label:(d.getUTCMonth()+1)+"/"+d.getUTCDate()+"("+"일월화수목금토"[d.getUTCDay()]+") 23:59"}}
 function simLoad(){const w=simWeek();SIMW=w.id;SIMLBL=w.label;try{SIM=JSON.parse(localStorage.getItem("iseul_sim_"+me.n+"_"+w.id)||"null")||{}}catch(e){SIM={}}if(typeof SIM!="object")SIM={};SIM.sel=SIM.sel||{};SIM.sent=SIM.sent||{}}
 function simSave(){try{localStorage.setItem("iseul_sim_"+me.n+"_"+SIMW,JSON.stringify(SIM))}catch(e){}}
 function simTotal(){let t=0;for(const k in SIM.sel)t+=(SIM.sel[k]||[]).length;return t}
-const SIMNAME={"hae-k4t8n":"이차방정식·이차함수","hae-k7p2w":"여러가지 방정식","hae-k9d5s":"여러가지 부등식","hae-k6m3v":"경우의 수·순열·조합"};
+const SIMNAME={"hae-x7k2q":"공수1 이차방정식·이차함수","hae-m3p9d":"공수1 여러가지 방정식·부등식","hae-c5n8r":"공수1 경우의 수·순열·조합","hae-z3w8k":"공수2 평면좌표·직선","hae-z7m4q":"공수2 원의 방정식","hae-k4t8n":"공수1 이차방정식·이차함수","hae-k7p2w":"공수1 여러가지 방정식","hae-k9d5s":"공수1 여러가지 부등식","hae-k6m3v":"공수1 경우의 수·순열·조합"};
 const simKey=a=>JSON.stringify([...(a||[])].sort());
 function simRepos(){const o=[REPO];for(const k of [...Object.keys(SIMNAME),...Object.keys(SIM.sel),...Object.keys(SIM.sent)])if(!o.includes(k))o.push(k);return o}
 function simDirty(){return simRepos().filter(r=>simKey(SIM.sel[r])!=simKey(SIM.sent[r]))}
